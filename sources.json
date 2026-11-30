@@ -157,6 +157,22 @@
     "Boston Pizza Cup": {
       "id": 16476,
       "tier": "Auto"
+    },
+    "Kingston": {
+      "id": 16571,
+      "tier": "Auto"
+    },
+    "Coffey Cup": {
+      "id": 16601,
+      "tier": "AA"
+    },
+    "Georgina Silver Stick (16900)": {
+      "id": 16900,
+      "tier": "Auto"
+    },
+    "Adam Keunen Challenge": {
+      "id": 16902,
+      "tier": "Auto"
     }
   }
 }
