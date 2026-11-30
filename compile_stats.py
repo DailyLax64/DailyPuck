@@ -382,9 +382,9 @@ def resolve_master_team(team_name, div_title="", source_name="", forced_tier=Non
     full_text = f"{team_div_text} {source_name}".upper()
 
     age = None
-    if re.search(r'\bU[- ]?11\b|\bATOM\b', full_text):
+    if re.search(r'\bU[- ]?11\b|\bATOM\b|\b2016\b', full_text):
         age = "U11"
-    elif re.search(r'\bU[- ]?14\b|\bBANTAM\b', full_text):
+    elif re.search(r'\bU[- ]?14\b|\bBANTAM\b|\b2013\b', full_text):
         age = "U14"
 
     if not age:
