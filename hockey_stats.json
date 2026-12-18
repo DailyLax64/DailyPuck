@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-17T13:58:02.730055+00:00",
-  "total_skaters": 3466,
-  "total_goalies": 476,
+  "generated_at": "2026-12-18T13:34:08.543380+00:00",
+  "total_skaters": 3467,
+  "total_goalies": 475,
   "total_standings_rows": 597,
-  "total_games": 1968,
+  "total_games": 1967,
   "skaters": [
     {
       "name": "NASH THOMAS",
@@ -3898,7 +3898,7 @@
       "name": "SHEA SMITH",
       "team": "Centre Wellington Fusion",
       "team_id": 537297,
-      "jersey": "11",
+      "jersey": "62",
       "position": "F",
       "age": "U14",
       "tier": "AA",
@@ -8832,7 +8832,7 @@
       "name": "LAKEN HITCHMAN",
       "team": "St Lawrence Steel",
       "team_id": 533221,
-      "jersey": "11",
+      "jersey": "71",
       "position": "F",
       "age": "U14",
       "tier": "AA",
@@ -8851,6 +8851,44 @@
           "a": 8,
           "pts": 26,
           "pim": 17,
+          "game_logs": []
+        }
+      ]
+    },
+    {
+      "name": "LINCOLN CLEMO",
+      "team": "Rideau St Lawrence Kings",
+      "team_id": 533211,
+      "jersey": "10",
+      "position": "F",
+      "age": "U14",
+      "tier": "AA",
+      "total_gp": 22,
+      "total_g": 14,
+      "total_a": 12,
+      "total_pts": 26,
+      "total_pim": 14,
+      "sources": [
+        {
+          "source_id": "15454",
+          "source_name": "HEO AA-A",
+          "source_type": "league",
+          "gp": 17,
+          "g": 13,
+          "a": 8,
+          "pts": 21,
+          "pim": 12,
+          "game_logs": []
+        },
+        {
+          "source_id": "16601",
+          "source_name": "Coffey Cup",
+          "source_type": "tournament",
+          "gp": 5,
+          "g": 1,
+          "a": 4,
+          "pts": 5,
+          "pim": 2,
           "game_logs": []
         }
       ]
@@ -11661,7 +11699,7 @@
       "name": "JASON KOLK",
       "team": "Flamborough Sabres",
       "team_id": 534725,
-      "jersey": "71",
+      "jersey": "11",
       "position": "F",
       "age": "U11",
       "tier": "AA",
@@ -12193,44 +12231,6 @@
       ]
     },
     {
-      "name": "LINCOLN CLEMO",
-      "team": "Rideau St Lawrence Kings",
-      "team_id": 533211,
-      "jersey": "10",
-      "position": "F",
-      "age": "U14",
-      "tier": "AA",
-      "total_gp": 21,
-      "total_g": 13,
-      "total_a": 11,
-      "total_pts": 24,
-      "total_pim": 14,
-      "sources": [
-        {
-          "source_id": "15454",
-          "source_name": "HEO AA-A",
-          "source_type": "league",
-          "gp": 16,
-          "g": 12,
-          "a": 7,
-          "pts": 19,
-          "pim": 12,
-          "game_logs": []
-        },
-        {
-          "source_id": "16601",
-          "source_name": "Coffey Cup",
-          "source_type": "tournament",
-          "gp": 5,
-          "g": 1,
-          "a": 4,
-          "pts": 5,
-          "pim": 2,
-          "game_logs": []
-        }
-      ]
-    },
-    {
       "name": "CAMERON ANTOINE-BILMER",
       "team": "Seaway Valley Rapids",
       "team_id": 533212,
@@ -12287,7 +12287,7 @@
       "position": "F",
       "age": "U14",
       "tier": "AA",
-      "total_gp": 25,
+      "total_gp": 26,
       "total_g": 16,
       "total_a": 8,
       "total_pts": 24,
@@ -12297,7 +12297,7 @@
           "source_id": "15454",
           "source_name": "HEO AA-A",
           "source_type": "league",
-          "gp": 15,
+          "gp": 16,
           "g": 7,
           "a": 5,
           "pts": 12,
@@ -13061,6 +13061,55 @@
           "a": 2,
           "pts": 4,
           "pim": 2,
+          "game_logs": []
+        }
+      ]
+    },
+    {
+      "name": "CAIUS MARTIN",
+      "team": "Glancaster Bombers",
+      "team_id": 534746,
+      "jersey": "96",
+      "position": "F",
+      "age": "U14",
+      "tier": "AA",
+      "total_gp": 17,
+      "total_g": 11,
+      "total_a": 13,
+      "total_pts": 24,
+      "total_pim": 20,
+      "sources": [
+        {
+          "source_id": "15497",
+          "source_name": "TCMHL AA",
+          "source_type": "league",
+          "gp": 16,
+          "g": 11,
+          "a": 13,
+          "pts": 24,
+          "pim": 20,
+          "game_logs": []
+        },
+        {
+          "source_id": "15556",
+          "source_name": "OMHA Ex Rep",
+          "source_type": "league",
+          "gp": 0,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 0,
+          "game_logs": []
+        },
+        {
+          "source_id": "15559",
+          "source_name": "Alliance Ex",
+          "source_type": "league",
+          "gp": 1,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 0,
           "game_logs": []
         }
       ]
@@ -14607,7 +14656,7 @@
       "position": "F",
       "age": "U14",
       "tier": "AA",
-      "total_gp": 18,
+      "total_gp": 19,
       "total_g": 11,
       "total_a": 12,
       "total_pts": 23,
@@ -14617,7 +14666,7 @@
           "source_id": "15497",
           "source_name": "TCMHL AA",
           "source_type": "league",
-          "gp": 17,
+          "gp": 18,
           "g": 10,
           "a": 12,
           "pts": 22,
@@ -16218,6 +16267,44 @@
       ]
     },
     {
+      "name": "JAMESON SUMMERS",
+      "team": "Rideau St Lawrence Kings",
+      "team_id": 533211,
+      "jersey": "9",
+      "position": "F",
+      "age": "U14",
+      "tier": "AA",
+      "total_gp": 22,
+      "total_g": 12,
+      "total_a": 10,
+      "total_pts": 22,
+      "total_pim": 4,
+      "sources": [
+        {
+          "source_id": "15454",
+          "source_name": "HEO AA-A",
+          "source_type": "league",
+          "gp": 17,
+          "g": 9,
+          "a": 8,
+          "pts": 17,
+          "pim": 2,
+          "game_logs": []
+        },
+        {
+          "source_id": "16601",
+          "source_name": "Coffey Cup",
+          "source_type": "tournament",
+          "gp": 5,
+          "g": 3,
+          "a": 2,
+          "pts": 5,
+          "pim": 2,
+          "game_logs": []
+        }
+      ]
+    },
+    {
       "name": "TRENTON MACKIE",
       "team": "Upper Ottawa Valley Aces",
       "team_id": 533182,
@@ -16300,6 +16387,104 @@
           "a": 2,
           "pts": 6,
           "pim": 2,
+          "game_logs": []
+        }
+      ]
+    },
+    {
+      "name": "WESTON YAKABUSKI",
+      "team": "Ottawa Valley Silver Seven",
+      "team_id": 533214,
+      "jersey": "11",
+      "position": "F",
+      "age": "U14",
+      "tier": "AA",
+      "total_gp": 27,
+      "total_g": 13,
+      "total_a": 9,
+      "total_pts": 22,
+      "total_pim": 18,
+      "sources": [
+        {
+          "source_id": "15454",
+          "source_name": "HEO AA-A",
+          "source_type": "league",
+          "gp": 17,
+          "g": 6,
+          "a": 7,
+          "pts": 13,
+          "pim": 14,
+          "game_logs": []
+        },
+        {
+          "source_id": "15746",
+          "source_name": "Mary Parkinson AA",
+          "source_type": "tournament",
+          "gp": 6,
+          "g": 2,
+          "a": 1,
+          "pts": 3,
+          "pim": 4,
+          "game_logs": []
+        },
+        {
+          "source_id": "16461",
+          "source_name": "Northumberland Silver Stick",
+          "source_type": "tournament",
+          "gp": 4,
+          "g": 5,
+          "a": 1,
+          "pts": 6,
+          "pim": 0,
+          "game_logs": []
+        }
+      ]
+    },
+    {
+      "name": "JONATHON KYTE",
+      "team": "Newmarket Renegades",
+      "team_id": 534100,
+      "jersey": "96",
+      "position": "F",
+      "age": "U14",
+      "tier": "AA",
+      "total_gp": 26,
+      "total_g": 12,
+      "total_a": 10,
+      "total_pts": 22,
+      "total_pim": 6,
+      "sources": [
+        {
+          "source_id": "15489",
+          "source_name": "YSMHL AA",
+          "source_type": "league",
+          "gp": 18,
+          "g": 9,
+          "a": 8,
+          "pts": 17,
+          "pim": 2,
+          "game_logs": []
+        },
+        {
+          "source_id": "15556",
+          "source_name": "OMHA Ex Rep",
+          "source_type": "league",
+          "gp": 2,
+          "g": 1,
+          "a": 0,
+          "pts": 1,
+          "pim": 0,
+          "game_logs": []
+        },
+        {
+          "source_id": "15996",
+          "source_name": "Newmarket AA",
+          "source_type": "tournament",
+          "gp": 6,
+          "g": 2,
+          "a": 2,
+          "pts": 4,
+          "pim": 4,
           "game_logs": []
         }
       ]
@@ -17206,6 +17391,55 @@
           "a": 1,
           "pts": 1,
           "pim": 0,
+          "game_logs": []
+        }
+      ]
+    },
+    {
+      "name": "HARRY NEALE",
+      "team": "Niagara Falls Canucks",
+      "team_id": 534795,
+      "jersey": "93",
+      "position": "F",
+      "age": "U11",
+      "tier": "AA",
+      "total_gp": 24,
+      "total_g": 10,
+      "total_a": 12,
+      "total_pts": 22,
+      "total_pim": 32,
+      "sources": [
+        {
+          "source_id": "15497",
+          "source_name": "TCMHL AA",
+          "source_type": "league",
+          "gp": 19,
+          "g": 7,
+          "a": 11,
+          "pts": 18,
+          "pim": 22,
+          "game_logs": []
+        },
+        {
+          "source_id": "15556",
+          "source_name": "OMHA Ex Rep",
+          "source_type": "league",
+          "gp": 1,
+          "g": 2,
+          "a": 1,
+          "pts": 3,
+          "pim": 2,
+          "game_logs": []
+        },
+        {
+          "source_id": "15764",
+          "source_name": "St. Catharines Early Bird AA",
+          "source_type": "tournament",
+          "gp": 4,
+          "g": 1,
+          "a": 0,
+          "pts": 1,
+          "pim": 8,
           "game_logs": []
         }
       ]
@@ -18786,6 +19020,44 @@
       ]
     },
     {
+      "name": "BLAKE CURRIE",
+      "team": "Rideau St Lawrence Kings",
+      "team_id": 533211,
+      "jersey": "23",
+      "position": "F",
+      "age": "U14",
+      "tier": "AA",
+      "total_gp": 21,
+      "total_g": 8,
+      "total_a": 13,
+      "total_pts": 21,
+      "total_pim": 6,
+      "sources": [
+        {
+          "source_id": "15454",
+          "source_name": "HEO AA-A",
+          "source_type": "league",
+          "gp": 17,
+          "g": 7,
+          "a": 11,
+          "pts": 18,
+          "pim": 4,
+          "game_logs": []
+        },
+        {
+          "source_id": "16601",
+          "source_name": "Coffey Cup",
+          "source_type": "tournament",
+          "gp": 4,
+          "g": 1,
+          "a": 2,
+          "pts": 3,
+          "pim": 2,
+          "game_logs": []
+        }
+      ]
+    },
+    {
       "name": "LIAM SAUV\u00c9",
       "team": "Eastern Ontario Cobras",
       "team_id": 533180,
@@ -19047,55 +19319,6 @@
       ]
     },
     {
-      "name": "WESTON YAKABUSKI",
-      "team": "Ottawa Valley Silver Seven",
-      "team_id": 533214,
-      "jersey": "11",
-      "position": "F",
-      "age": "U14",
-      "tier": "AA",
-      "total_gp": 26,
-      "total_g": 12,
-      "total_a": 9,
-      "total_pts": 21,
-      "total_pim": 18,
-      "sources": [
-        {
-          "source_id": "15454",
-          "source_name": "HEO AA-A",
-          "source_type": "league",
-          "gp": 16,
-          "g": 5,
-          "a": 7,
-          "pts": 12,
-          "pim": 14,
-          "game_logs": []
-        },
-        {
-          "source_id": "15746",
-          "source_name": "Mary Parkinson AA",
-          "source_type": "tournament",
-          "gp": 6,
-          "g": 2,
-          "a": 1,
-          "pts": 3,
-          "pim": 4,
-          "game_logs": []
-        },
-        {
-          "source_id": "16461",
-          "source_name": "Northumberland Silver Stick",
-          "source_type": "tournament",
-          "gp": 4,
-          "g": 5,
-          "a": 1,
-          "pts": 6,
-          "pim": 0,
-          "game_logs": []
-        }
-      ]
-    },
-    {
       "name": "RILEY BENNETT",
       "team": "Barrie Colts",
       "team_id": 534122,
@@ -19151,55 +19374,6 @@
           "a": 0,
           "pts": 2,
           "pim": 0,
-          "game_logs": []
-        }
-      ]
-    },
-    {
-      "name": "JONATHON KYTE",
-      "team": "Newmarket Renegades",
-      "team_id": 534100,
-      "jersey": "96",
-      "position": "F",
-      "age": "U14",
-      "tier": "AA",
-      "total_gp": 25,
-      "total_g": 11,
-      "total_a": 10,
-      "total_pts": 21,
-      "total_pim": 6,
-      "sources": [
-        {
-          "source_id": "15489",
-          "source_name": "YSMHL AA",
-          "source_type": "league",
-          "gp": 17,
-          "g": 8,
-          "a": 8,
-          "pts": 16,
-          "pim": 2,
-          "game_logs": []
-        },
-        {
-          "source_id": "15556",
-          "source_name": "OMHA Ex Rep",
-          "source_type": "league",
-          "gp": 2,
-          "g": 1,
-          "a": 0,
-          "pts": 1,
-          "pim": 0,
-          "game_logs": []
-        },
-        {
-          "source_id": "15996",
-          "source_name": "Newmarket AA",
-          "source_type": "tournament",
-          "gp": 6,
-          "g": 2,
-          "a": 2,
-          "pts": 4,
-          "pim": 4,
           "game_logs": []
         }
       ]
@@ -20133,55 +20307,6 @@
       ]
     },
     {
-      "name": "CAIUS MARTIN",
-      "team": "Glancaster Bombers",
-      "team_id": 534746,
-      "jersey": "96",
-      "position": "F",
-      "age": "U14",
-      "tier": "AA",
-      "total_gp": 16,
-      "total_g": 10,
-      "total_a": 11,
-      "total_pts": 21,
-      "total_pim": 20,
-      "sources": [
-        {
-          "source_id": "15497",
-          "source_name": "TCMHL AA",
-          "source_type": "league",
-          "gp": 15,
-          "g": 10,
-          "a": 11,
-          "pts": 21,
-          "pim": 20,
-          "game_logs": []
-        },
-        {
-          "source_id": "15556",
-          "source_name": "OMHA Ex Rep",
-          "source_type": "league",
-          "gp": 0,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 0,
-          "game_logs": []
-        },
-        {
-          "source_id": "15559",
-          "source_name": "Alliance Ex",
-          "source_type": "league",
-          "gp": 1,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 0,
-          "game_logs": []
-        }
-      ]
-    },
-    {
       "name": "HUNTER BUCK",
       "team": "Norfolk Knights",
       "team_id": 537289,
@@ -20940,44 +21065,6 @@
       ]
     },
     {
-      "name": "JAMESON SUMMERS",
-      "team": "Rideau St Lawrence Kings",
-      "team_id": 533211,
-      "jersey": "9",
-      "position": "F",
-      "age": "U14",
-      "tier": "AA",
-      "total_gp": 21,
-      "total_g": 10,
-      "total_a": 10,
-      "total_pts": 20,
-      "total_pim": 4,
-      "sources": [
-        {
-          "source_id": "15454",
-          "source_name": "HEO AA-A",
-          "source_type": "league",
-          "gp": 16,
-          "g": 7,
-          "a": 8,
-          "pts": 15,
-          "pim": 2,
-          "game_logs": []
-        },
-        {
-          "source_id": "16601",
-          "source_name": "Coffey Cup",
-          "source_type": "tournament",
-          "gp": 5,
-          "g": 3,
-          "a": 2,
-          "pts": 5,
-          "pim": 2,
-          "game_logs": []
-        }
-      ]
-    },
-    {
       "name": "BRODY CERULLO",
       "team": "Cumberland Jr Grads",
       "team_id": 533187,
@@ -21316,6 +21403,55 @@
       ]
     },
     {
+      "name": "DYLAN BALNEAVES",
+      "team": "Newmarket Renegades",
+      "team_id": 534100,
+      "jersey": "8",
+      "position": "F",
+      "age": "U14",
+      "tier": "AA",
+      "total_gp": 26,
+      "total_g": 13,
+      "total_a": 7,
+      "total_pts": 20,
+      "total_pim": 16,
+      "sources": [
+        {
+          "source_id": "15489",
+          "source_name": "YSMHL AA",
+          "source_type": "league",
+          "gp": 18,
+          "g": 9,
+          "a": 6,
+          "pts": 15,
+          "pim": 8,
+          "game_logs": []
+        },
+        {
+          "source_id": "15556",
+          "source_name": "OMHA Ex Rep",
+          "source_type": "league",
+          "gp": 2,
+          "g": 2,
+          "a": 0,
+          "pts": 2,
+          "pim": 0,
+          "game_logs": []
+        },
+        {
+          "source_id": "15996",
+          "source_name": "Newmarket AA",
+          "source_type": "tournament",
+          "gp": 6,
+          "g": 2,
+          "a": 1,
+          "pts": 3,
+          "pim": 8,
+          "game_logs": []
+        }
+      ]
+    },
+    {
       "name": "GRACE MARTONE",
       "team": "TNT Tornados",
       "team_id": 534091,
@@ -21383,7 +21519,7 @@
       "position": "F",
       "age": "U14",
       "tier": "AA",
-      "total_gp": 26,
+      "total_gp": 27,
       "total_g": 11,
       "total_a": 9,
       "total_pts": 20,
@@ -21393,7 +21529,7 @@
           "source_id": "15489",
           "source_name": "YSMHL AA",
           "source_type": "league",
-          "gp": 13,
+          "gp": 14,
           "g": 7,
           "a": 5,
           "pts": 12,
@@ -22010,55 +22146,6 @@
           "a": 2,
           "pts": 4,
           "pim": 0,
-          "game_logs": []
-        }
-      ]
-    },
-    {
-      "name": "HARRY NEALE",
-      "team": "Niagara Falls Canucks",
-      "team_id": 534795,
-      "jersey": "93",
-      "position": "F",
-      "age": "U11",
-      "tier": "AA",
-      "total_gp": 23,
-      "total_g": 9,
-      "total_a": 11,
-      "total_pts": 20,
-      "total_pim": 30,
-      "sources": [
-        {
-          "source_id": "15497",
-          "source_name": "TCMHL AA",
-          "source_type": "league",
-          "gp": 18,
-          "g": 6,
-          "a": 10,
-          "pts": 16,
-          "pim": 20,
-          "game_logs": []
-        },
-        {
-          "source_id": "15556",
-          "source_name": "OMHA Ex Rep",
-          "source_type": "league",
-          "gp": 1,
-          "g": 2,
-          "a": 1,
-          "pts": 3,
-          "pim": 2,
-          "game_logs": []
-        },
-        {
-          "source_id": "15764",
-          "source_name": "St. Catharines Early Bird AA",
-          "source_type": "tournament",
-          "gp": 4,
-          "g": 1,
-          "a": 0,
-          "pts": 1,
-          "pim": 8,
           "game_logs": []
         }
       ]
@@ -24131,44 +24218,6 @@
       ]
     },
     {
-      "name": "BLAKE CURRIE",
-      "team": "Rideau St Lawrence Kings",
-      "team_id": 533211,
-      "jersey": "23",
-      "position": "F",
-      "age": "U14",
-      "tier": "AA",
-      "total_gp": 20,
-      "total_g": 7,
-      "total_a": 12,
-      "total_pts": 19,
-      "total_pim": 6,
-      "sources": [
-        {
-          "source_id": "15454",
-          "source_name": "HEO AA-A",
-          "source_type": "league",
-          "gp": 16,
-          "g": 6,
-          "a": 10,
-          "pts": 16,
-          "pim": 4,
-          "game_logs": []
-        },
-        {
-          "source_id": "16601",
-          "source_name": "Coffey Cup",
-          "source_type": "tournament",
-          "gp": 4,
-          "g": 1,
-          "a": 2,
-          "pts": 3,
-          "pim": 2,
-          "game_logs": []
-        }
-      ]
-    },
-    {
       "name": "DANTE DALIA",
       "team": "Newmarket Renegades",
       "team_id": 534121,
@@ -24224,55 +24273,6 @@
           "a": 0,
           "pts": 1,
           "pim": 12,
-          "game_logs": []
-        }
-      ]
-    },
-    {
-      "name": "DYLAN BALNEAVES",
-      "team": "Newmarket Renegades",
-      "team_id": 534100,
-      "jersey": "8",
-      "position": "F",
-      "age": "U14",
-      "tier": "AA",
-      "total_gp": 25,
-      "total_g": 12,
-      "total_a": 7,
-      "total_pts": 19,
-      "total_pim": 16,
-      "sources": [
-        {
-          "source_id": "15489",
-          "source_name": "YSMHL AA",
-          "source_type": "league",
-          "gp": 17,
-          "g": 8,
-          "a": 6,
-          "pts": 14,
-          "pim": 8,
-          "game_logs": []
-        },
-        {
-          "source_id": "15556",
-          "source_name": "OMHA Ex Rep",
-          "source_type": "league",
-          "gp": 2,
-          "g": 2,
-          "a": 0,
-          "pts": 2,
-          "pim": 0,
-          "game_logs": []
-        },
-        {
-          "source_id": "15996",
-          "source_name": "Newmarket AA",
-          "source_type": "tournament",
-          "gp": 6,
-          "g": 2,
-          "a": 1,
-          "pts": 3,
-          "pim": 8,
           "game_logs": []
         }
       ]
@@ -24628,6 +24628,115 @@
           "a": 2,
           "pts": 7,
           "pim": 0,
+          "game_logs": []
+        }
+      ]
+    },
+    {
+      "name": "TYLER FOSTER",
+      "team": "Glancaster Bombers",
+      "team_id": 534746,
+      "jersey": "15",
+      "position": "F",
+      "age": "U14",
+      "tier": "AA",
+      "total_gp": 19,
+      "total_g": 9,
+      "total_a": 10,
+      "total_pts": 19,
+      "total_pim": 8,
+      "sources": [
+        {
+          "source_id": "15497",
+          "source_name": "TCMHL AA",
+          "source_type": "league",
+          "gp": 18,
+          "g": 9,
+          "a": 10,
+          "pts": 19,
+          "pim": 8,
+          "game_logs": []
+        },
+        {
+          "source_id": "15556",
+          "source_name": "OMHA Ex Rep",
+          "source_type": "league",
+          "gp": 0,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 0,
+          "game_logs": []
+        },
+        {
+          "source_id": "15559",
+          "source_name": "Alliance Ex",
+          "source_type": "league",
+          "gp": 1,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 0,
+          "game_logs": []
+        }
+      ]
+    },
+    {
+      "name": "GAVIN GOZZARD",
+      "team": "Norfolk Knights",
+      "team_id": 537296,
+      "jersey": "29",
+      "position": "F",
+      "age": "U14",
+      "tier": "AA",
+      "total_gp": 27,
+      "total_g": 15,
+      "total_a": 4,
+      "total_pts": 19,
+      "total_pim": 20,
+      "sources": [
+        {
+          "source_id": "15497",
+          "source_name": "TCMHL AA",
+          "source_type": "league",
+          "gp": 20,
+          "g": 14,
+          "a": 3,
+          "pts": 17,
+          "pim": 14,
+          "game_logs": []
+        },
+        {
+          "source_id": "15556",
+          "source_name": "OMHA Ex Rep",
+          "source_type": "league",
+          "gp": 0,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 0,
+          "game_logs": []
+        },
+        {
+          "source_id": "15996",
+          "source_name": "Newmarket AA",
+          "source_type": "tournament",
+          "gp": 4,
+          "g": 1,
+          "a": 0,
+          "pts": 1,
+          "pim": 2,
+          "game_logs": []
+        },
+        {
+          "source_id": "16255",
+          "source_name": "Stratford Regional Silver Stick",
+          "source_type": "tournament",
+          "gp": 3,
+          "g": 0,
+          "a": 1,
+          "pts": 1,
+          "pim": 4,
           "game_logs": []
         }
       ]
@@ -25479,6 +25588,44 @@
           "a": 1,
           "pts": 5,
           "pim": 0,
+          "game_logs": []
+        }
+      ]
+    },
+    {
+      "name": "JACOB FOX",
+      "team": "Rideau St Lawrence Kings",
+      "team_id": 533211,
+      "jersey": "98",
+      "position": "F",
+      "age": "U14",
+      "tier": "AA",
+      "total_gp": 21,
+      "total_g": 8,
+      "total_a": 10,
+      "total_pts": 18,
+      "total_pim": 22,
+      "sources": [
+        {
+          "source_id": "15454",
+          "source_name": "HEO AA-A",
+          "source_type": "league",
+          "gp": 16,
+          "g": 4,
+          "a": 6,
+          "pts": 10,
+          "pim": 12,
+          "game_logs": []
+        },
+        {
+          "source_id": "16601",
+          "source_name": "Coffey Cup",
+          "source_type": "tournament",
+          "gp": 5,
+          "g": 4,
+          "a": 4,
+          "pts": 8,
+          "pim": 10,
           "game_logs": []
         }
       ]
@@ -26500,115 +26647,6 @@
           "a": 2,
           "pts": 4,
           "pim": 6,
-          "game_logs": []
-        }
-      ]
-    },
-    {
-      "name": "TYLER FOSTER",
-      "team": "Glancaster Bombers",
-      "team_id": 534746,
-      "jersey": "15",
-      "position": "F",
-      "age": "U14",
-      "tier": "AA",
-      "total_gp": 18,
-      "total_g": 9,
-      "total_a": 9,
-      "total_pts": 18,
-      "total_pim": 8,
-      "sources": [
-        {
-          "source_id": "15497",
-          "source_name": "TCMHL AA",
-          "source_type": "league",
-          "gp": 17,
-          "g": 9,
-          "a": 9,
-          "pts": 18,
-          "pim": 8,
-          "game_logs": []
-        },
-        {
-          "source_id": "15556",
-          "source_name": "OMHA Ex Rep",
-          "source_type": "league",
-          "gp": 0,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 0,
-          "game_logs": []
-        },
-        {
-          "source_id": "15559",
-          "source_name": "Alliance Ex",
-          "source_type": "league",
-          "gp": 1,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 0,
-          "game_logs": []
-        }
-      ]
-    },
-    {
-      "name": "GAVIN GOZZARD",
-      "team": "Norfolk Knights",
-      "team_id": 537296,
-      "jersey": "29",
-      "position": "F",
-      "age": "U14",
-      "tier": "AA",
-      "total_gp": 26,
-      "total_g": 14,
-      "total_a": 4,
-      "total_pts": 18,
-      "total_pim": 20,
-      "sources": [
-        {
-          "source_id": "15497",
-          "source_name": "TCMHL AA",
-          "source_type": "league",
-          "gp": 19,
-          "g": 13,
-          "a": 3,
-          "pts": 16,
-          "pim": 14,
-          "game_logs": []
-        },
-        {
-          "source_id": "15556",
-          "source_name": "OMHA Ex Rep",
-          "source_type": "league",
-          "gp": 0,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 0,
-          "game_logs": []
-        },
-        {
-          "source_id": "15996",
-          "source_name": "Newmarket AA",
-          "source_type": "tournament",
-          "gp": 4,
-          "g": 1,
-          "a": 0,
-          "pts": 1,
-          "pim": 2,
-          "game_logs": []
-        },
-        {
-          "source_id": "16255",
-          "source_name": "Stratford Regional Silver Stick",
-          "source_type": "tournament",
-          "gp": 3,
-          "g": 0,
-          "a": 1,
-          "pts": 1,
-          "pim": 4,
           "game_logs": []
         }
       ]
@@ -28386,7 +28424,7 @@
       "name": "RYAN MALONEY",
       "team": "Seaway Valley Rapids",
       "team_id": 533212,
-      "jersey": "18",
+      "jersey": "40",
       "position": "F",
       "age": "U14",
       "tier": "AA",
@@ -28652,21 +28690,21 @@
       "position": "F",
       "age": "U14",
       "tier": "AA",
-      "total_gp": 25,
+      "total_gp": 26,
       "total_g": 8,
       "total_a": 9,
       "total_pts": 17,
-      "total_pim": 34,
+      "total_pim": 36,
       "sources": [
         {
           "source_id": "15489",
           "source_name": "YSMHL AA",
           "source_type": "league",
-          "gp": 17,
+          "gp": 18,
           "g": 8,
           "a": 4,
           "pts": 12,
-          "pim": 18,
+          "pim": 20,
           "game_logs": []
         },
         {
@@ -29410,6 +29448,55 @@
           "a": 4,
           "pts": 8,
           "pim": 2,
+          "game_logs": []
+        }
+      ]
+    },
+    {
+      "name": "KAYDEN VAIL",
+      "team": "Niagara Falls Canucks",
+      "team_id": 534795,
+      "jersey": "19",
+      "position": "F",
+      "age": "U11",
+      "tier": "AA",
+      "total_gp": 25,
+      "total_g": 7,
+      "total_a": 10,
+      "total_pts": 17,
+      "total_pim": 4,
+      "sources": [
+        {
+          "source_id": "15497",
+          "source_name": "TCMHL AA",
+          "source_type": "league",
+          "gp": 20,
+          "g": 7,
+          "a": 8,
+          "pts": 15,
+          "pim": 4,
+          "game_logs": []
+        },
+        {
+          "source_id": "15556",
+          "source_name": "OMHA Ex Rep",
+          "source_type": "league",
+          "gp": 1,
+          "g": 0,
+          "a": 2,
+          "pts": 2,
+          "pim": 0,
+          "game_logs": []
+        },
+        {
+          "source_id": "15764",
+          "source_name": "St. Catharines Early Bird AA",
+          "source_type": "tournament",
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 0,
           "game_logs": []
         }
       ]
@@ -31332,6 +31419,55 @@
       ]
     },
     {
+      "name": "MATIX MOLYNEAUX",
+      "team": "Ottawa Valley Silver Seven",
+      "team_id": 533214,
+      "jersey": "16",
+      "position": "F",
+      "age": "U14",
+      "tier": "AA",
+      "total_gp": 25,
+      "total_g": 5,
+      "total_a": 11,
+      "total_pts": 16,
+      "total_pim": 28,
+      "sources": [
+        {
+          "source_id": "15454",
+          "source_name": "HEO AA-A",
+          "source_type": "league",
+          "gp": 17,
+          "g": 4,
+          "a": 8,
+          "pts": 12,
+          "pim": 12,
+          "game_logs": []
+        },
+        {
+          "source_id": "15746",
+          "source_name": "Mary Parkinson AA",
+          "source_type": "tournament",
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 16,
+          "game_logs": []
+        },
+        {
+          "source_id": "16461",
+          "source_name": "Northumberland Silver Stick",
+          "source_type": "tournament",
+          "gp": 4,
+          "g": 1,
+          "a": 3,
+          "pts": 4,
+          "pim": 0,
+          "game_logs": []
+        }
+      ]
+    },
+    {
       "name": "JAKE DREVNIOK",
       "team": "Gloucester Rangers",
       "team_id": 533217,
@@ -31376,6 +31512,55 @@
           "a": 1,
           "pts": 3,
           "pim": 4,
+          "game_logs": []
+        }
+      ]
+    },
+    {
+      "name": "KARSON EARLE",
+      "team": "Ottawa Valley Silver Seven",
+      "team_id": 533214,
+      "jersey": "19",
+      "position": "F",
+      "age": "U14",
+      "tier": "AA",
+      "total_gp": 20,
+      "total_g": 7,
+      "total_a": 9,
+      "total_pts": 16,
+      "total_pim": 19,
+      "sources": [
+        {
+          "source_id": "15454",
+          "source_name": "HEO AA-A",
+          "source_type": "league",
+          "gp": 13,
+          "g": 4,
+          "a": 4,
+          "pts": 8,
+          "pim": 19,
+          "game_logs": []
+        },
+        {
+          "source_id": "15746",
+          "source_name": "Mary Parkinson AA",
+          "source_type": "tournament",
+          "gp": 4,
+          "g": 1,
+          "a": 2,
+          "pts": 3,
+          "pim": 0,
+          "game_logs": []
+        },
+        {
+          "source_id": "16461",
+          "source_name": "Northumberland Silver Stick",
+          "source_type": "tournament",
+          "gp": 3,
+          "g": 2,
+          "a": 3,
+          "pts": 5,
+          "pim": 0,
           "game_logs": []
         }
       ]
@@ -31666,7 +31851,7 @@
       "position": "F",
       "age": "U14",
       "tier": "AA",
-      "total_gp": 24,
+      "total_gp": 25,
       "total_g": 10,
       "total_a": 6,
       "total_pts": 16,
@@ -31676,7 +31861,7 @@
           "source_id": "15489",
           "source_name": "YSMHL AA",
           "source_type": "league",
-          "gp": 16,
+          "gp": 17,
           "g": 7,
           "a": 2,
           "pts": 9,
@@ -32499,50 +32684,61 @@
       ]
     },
     {
-      "name": "KAYDEN VAIL",
-      "team": "Niagara Falls Canucks",
-      "team_id": 534795,
-      "jersey": "19",
+      "name": "TUCKER KOWTALUK",
+      "team": "Norfolk Knights",
+      "team_id": 537296,
+      "jersey": "14",
       "position": "F",
-      "age": "U11",
+      "age": "U14",
       "tier": "AA",
-      "total_gp": 24,
-      "total_g": 6,
-      "total_a": 10,
+      "total_gp": 27,
+      "total_g": 8,
+      "total_a": 8,
       "total_pts": 16,
-      "total_pim": 4,
+      "total_pim": 34,
       "sources": [
         {
           "source_id": "15497",
           "source_name": "TCMHL AA",
           "source_type": "league",
-          "gp": 19,
-          "g": 6,
-          "a": 8,
-          "pts": 14,
-          "pim": 4,
+          "gp": 20,
+          "g": 7,
+          "a": 6,
+          "pts": 13,
+          "pim": 32,
           "game_logs": []
         },
         {
           "source_id": "15556",
           "source_name": "OMHA Ex Rep",
           "source_type": "league",
-          "gp": 1,
+          "gp": 0,
           "g": 0,
-          "a": 2,
+          "a": 0,
+          "pts": 0,
+          "pim": 0,
+          "game_logs": []
+        },
+        {
+          "source_id": "15996",
+          "source_name": "Newmarket AA",
+          "source_type": "tournament",
+          "gp": 4,
+          "g": 1,
+          "a": 1,
           "pts": 2,
           "pim": 0,
           "game_logs": []
         },
         {
-          "source_id": "15764",
-          "source_name": "St. Catharines Early Bird AA",
+          "source_id": "16255",
+          "source_name": "Stratford Regional Silver Stick",
           "source_type": "tournament",
-          "gp": 4,
+          "gp": 3,
           "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 0,
+          "a": 1,
+          "pts": 1,
+          "pim": 2,
           "game_logs": []
         }
       ]
@@ -35556,93 +35752,6 @@
       ]
     },
     {
-      "name": "KARSON EARLE",
-      "team": "Ottawa Valley Silver Seven",
-      "team_id": 533214,
-      "jersey": "19",
-      "position": "F",
-      "age": "U14",
-      "tier": "AA",
-      "total_gp": 19,
-      "total_g": 7,
-      "total_a": 8,
-      "total_pts": 15,
-      "total_pim": 19,
-      "sources": [
-        {
-          "source_id": "15454",
-          "source_name": "HEO AA-A",
-          "source_type": "league",
-          "gp": 12,
-          "g": 4,
-          "a": 3,
-          "pts": 7,
-          "pim": 19,
-          "game_logs": []
-        },
-        {
-          "source_id": "15746",
-          "source_name": "Mary Parkinson AA",
-          "source_type": "tournament",
-          "gp": 4,
-          "g": 1,
-          "a": 2,
-          "pts": 3,
-          "pim": 0,
-          "game_logs": []
-        },
-        {
-          "source_id": "16461",
-          "source_name": "Northumberland Silver Stick",
-          "source_type": "tournament",
-          "gp": 3,
-          "g": 2,
-          "a": 3,
-          "pts": 5,
-          "pim": 0,
-          "game_logs": []
-        }
-      ]
-    },
-    {
-      "name": "JACOB FOX",
-      "team": "Rideau St Lawrence Kings",
-      "team_id": 533211,
-      "jersey": "98",
-      "position": "F",
-      "age": "U14",
-      "tier": "AA",
-      "total_gp": 20,
-      "total_g": 7,
-      "total_a": 8,
-      "total_pts": 15,
-      "total_pim": 22,
-      "sources": [
-        {
-          "source_id": "15454",
-          "source_name": "HEO AA-A",
-          "source_type": "league",
-          "gp": 15,
-          "g": 3,
-          "a": 4,
-          "pts": 7,
-          "pim": 12,
-          "game_logs": []
-        },
-        {
-          "source_id": "16601",
-          "source_name": "Coffey Cup",
-          "source_type": "tournament",
-          "gp": 5,
-          "g": 4,
-          "a": 4,
-          "pts": 8,
-          "pim": 10,
-          "game_logs": []
-        }
-      ]
-    },
-    {
       "name": "LIAM DUSSAULT",
       "team": "Gloucester Rangers",
       "team_id": 533217,
@@ -35686,6 +35795,77 @@
           "g": 2,
           "a": 1,
           "pts": 3,
+          "pim": 0,
+          "game_logs": []
+        }
+      ]
+    },
+    {
+      "name": "GRADY GREEN",
+      "team": "Collingwood Jr Blues",
+      "team_id": 534178,
+      "jersey": "11",
+      "position": "F",
+      "age": "U14",
+      "tier": "AA",
+      "total_gp": 29,
+      "total_g": 7,
+      "total_a": 8,
+      "total_pts": 15,
+      "total_pim": 4,
+      "sources": [
+        {
+          "source_id": "15489",
+          "source_name": "YSMHL AA",
+          "source_type": "league",
+          "gp": 16,
+          "g": 6,
+          "a": 7,
+          "pts": 13,
+          "pim": 4,
+          "game_logs": []
+        },
+        {
+          "source_id": "15556",
+          "source_name": "OMHA Ex Rep",
+          "source_type": "league",
+          "gp": 1,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 0,
+          "game_logs": []
+        },
+        {
+          "source_id": "15940",
+          "source_name": "TNT Early Bird",
+          "source_type": "tournament",
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts": 1,
+          "pim": 0,
+          "game_logs": []
+        },
+        {
+          "source_id": "16396",
+          "source_name": "Waterloo Memorial",
+          "source_type": "tournament",
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 0,
+          "game_logs": []
+        },
+        {
+          "source_id": "16902",
+          "source_name": "Adam Keunen Challenge",
+          "source_type": "tournament",
+          "gp": 4,
+          "g": 1,
+          "a": 0,
+          "pts": 1,
           "pim": 0,
           "game_logs": []
         }
@@ -35819,21 +35999,21 @@
       "position": "F",
       "age": "U14",
       "tier": "AA",
-      "total_gp": 28,
+      "total_gp": 29,
       "total_g": 4,
       "total_a": 11,
       "total_pts": 15,
-      "total_pim": 32,
+      "total_pim": 34,
       "sources": [
         {
           "source_id": "15489",
           "source_name": "YSMHL AA",
           "source_type": "league",
-          "gp": 15,
+          "gp": 16,
           "g": 3,
           "a": 7,
           "pts": 10,
-          "pim": 16,
+          "pim": 18,
           "game_logs": []
         },
         {
@@ -37122,6 +37302,66 @@
           "a": 1,
           "pts": 3,
           "pim": 0,
+          "game_logs": []
+        }
+      ]
+    },
+    {
+      "name": "JACKSON OXFORD",
+      "team": "Norfolk Knights",
+      "team_id": 537296,
+      "jersey": "98",
+      "position": "F",
+      "age": "U14",
+      "tier": "AA",
+      "total_gp": 25,
+      "total_g": 5,
+      "total_a": 10,
+      "total_pts": 15,
+      "total_pim": 52,
+      "sources": [
+        {
+          "source_id": "15497",
+          "source_name": "TCMHL AA",
+          "source_type": "league",
+          "gp": 18,
+          "g": 2,
+          "a": 7,
+          "pts": 9,
+          "pim": 42,
+          "game_logs": []
+        },
+        {
+          "source_id": "15556",
+          "source_name": "OMHA Ex Rep",
+          "source_type": "league",
+          "gp": 0,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 0,
+          "game_logs": []
+        },
+        {
+          "source_id": "15996",
+          "source_name": "Newmarket AA",
+          "source_type": "tournament",
+          "gp": 4,
+          "g": 0,
+          "a": 2,
+          "pts": 2,
+          "pim": 6,
+          "game_logs": []
+        },
+        {
+          "source_id": "16255",
+          "source_name": "Stratford Regional Silver Stick",
+          "source_type": "tournament",
+          "gp": 3,
+          "g": 3,
+          "a": 1,
+          "pts": 4,
+          "pim": 4,
           "game_logs": []
         }
       ]
@@ -38996,6 +39236,44 @@
       ]
     },
     {
+      "name": "GRAYSON HEWITT",
+      "team": "Rideau St Lawrence Kings",
+      "team_id": 533211,
+      "jersey": "34",
+      "position": "F",
+      "age": "U14",
+      "tier": "AA",
+      "total_gp": 21,
+      "total_g": 7,
+      "total_a": 7,
+      "total_pts": 14,
+      "total_pim": 4,
+      "sources": [
+        {
+          "source_id": "15454",
+          "source_name": "HEO AA-A",
+          "source_type": "league",
+          "gp": 16,
+          "g": 5,
+          "a": 7,
+          "pts": 12,
+          "pim": 4,
+          "game_logs": []
+        },
+        {
+          "source_id": "16601",
+          "source_name": "Coffey Cup",
+          "source_type": "tournament",
+          "gp": 5,
+          "g": 2,
+          "a": 0,
+          "pts": 2,
+          "pim": 0,
+          "game_logs": []
+        }
+      ]
+    },
+    {
       "name": "WILLIAM FORTIER",
       "team": "Cumberland Jr Grads",
       "team_id": 533220,
@@ -39143,55 +39421,6 @@
       ]
     },
     {
-      "name": "MATIX MOLYNEAUX",
-      "team": "Ottawa Valley Silver Seven",
-      "team_id": 533214,
-      "jersey": "16",
-      "position": "F",
-      "age": "U14",
-      "tier": "AA",
-      "total_gp": 24,
-      "total_g": 4,
-      "total_a": 10,
-      "total_pts": 14,
-      "total_pim": 28,
-      "sources": [
-        {
-          "source_id": "15454",
-          "source_name": "HEO AA-A",
-          "source_type": "league",
-          "gp": 16,
-          "g": 3,
-          "a": 7,
-          "pts": 10,
-          "pim": 12,
-          "game_logs": []
-        },
-        {
-          "source_id": "15746",
-          "source_name": "Mary Parkinson AA",
-          "source_type": "tournament",
-          "gp": 4,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 16,
-          "game_logs": []
-        },
-        {
-          "source_id": "16461",
-          "source_name": "Northumberland Silver Stick",
-          "source_type": "tournament",
-          "gp": 4,
-          "g": 1,
-          "a": 3,
-          "pts": 4,
-          "pim": 0,
-          "game_logs": []
-        }
-      ]
-    },
-    {
       "name": "OWEN BEAUCLAIR",
       "team": "Seaway Valley Rapids",
       "team_id": 533212,
@@ -39285,77 +39514,6 @@
           "a": 1,
           "pts": 1,
           "pim": 14,
-          "game_logs": []
-        }
-      ]
-    },
-    {
-      "name": "GRADY GREEN",
-      "team": "Collingwood Jr Blues",
-      "team_id": 534178,
-      "jersey": "11",
-      "position": "F",
-      "age": "U14",
-      "tier": "AA",
-      "total_gp": 28,
-      "total_g": 6,
-      "total_a": 8,
-      "total_pts": 14,
-      "total_pim": 4,
-      "sources": [
-        {
-          "source_id": "15489",
-          "source_name": "YSMHL AA",
-          "source_type": "league",
-          "gp": 15,
-          "g": 5,
-          "a": 7,
-          "pts": 12,
-          "pim": 4,
-          "game_logs": []
-        },
-        {
-          "source_id": "15556",
-          "source_name": "OMHA Ex Rep",
-          "source_type": "league",
-          "gp": 1,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 0,
-          "game_logs": []
-        },
-        {
-          "source_id": "15940",
-          "source_name": "TNT Early Bird",
-          "source_type": "tournament",
-          "gp": 4,
-          "g": 0,
-          "a": 1,
-          "pts": 1,
-          "pim": 0,
-          "game_logs": []
-        },
-        {
-          "source_id": "16396",
-          "source_name": "Waterloo Memorial",
-          "source_type": "tournament",
-          "gp": 4,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 0,
-          "game_logs": []
-        },
-        {
-          "source_id": "16902",
-          "source_name": "Adam Keunen Challenge",
-          "source_type": "tournament",
-          "gp": 4,
-          "g": 1,
-          "a": 0,
-          "pts": 1,
-          "pim": 0,
           "game_logs": []
         }
       ]
@@ -40469,66 +40627,6 @@
           "a": 0,
           "pts": 0,
           "pim": 0,
-          "game_logs": []
-        }
-      ]
-    },
-    {
-      "name": "TUCKER KOWTALUK",
-      "team": "Norfolk Knights",
-      "team_id": 537296,
-      "jersey": "14",
-      "position": "F",
-      "age": "U14",
-      "tier": "AA",
-      "total_gp": 26,
-      "total_g": 7,
-      "total_a": 7,
-      "total_pts": 14,
-      "total_pim": 30,
-      "sources": [
-        {
-          "source_id": "15497",
-          "source_name": "TCMHL AA",
-          "source_type": "league",
-          "gp": 19,
-          "g": 6,
-          "a": 5,
-          "pts": 11,
-          "pim": 28,
-          "game_logs": []
-        },
-        {
-          "source_id": "15556",
-          "source_name": "OMHA Ex Rep",
-          "source_type": "league",
-          "gp": 0,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 0,
-          "game_logs": []
-        },
-        {
-          "source_id": "15996",
-          "source_name": "Newmarket AA",
-          "source_type": "tournament",
-          "gp": 4,
-          "g": 1,
-          "a": 1,
-          "pts": 2,
-          "pim": 0,
-          "game_logs": []
-        },
-        {
-          "source_id": "16255",
-          "source_name": "Stratford Regional Silver Stick",
-          "source_type": "tournament",
-          "gp": 3,
-          "g": 0,
-          "a": 1,
-          "pts": 1,
-          "pim": 2,
           "game_logs": []
         }
       ]
@@ -42129,6 +42227,44 @@
       ]
     },
     {
+      "name": "KANE COOPER",
+      "team": "Rideau St Lawrence Kings",
+      "team_id": 533211,
+      "jersey": "7",
+      "position": "F",
+      "age": "U14",
+      "tier": "AA",
+      "total_gp": 20,
+      "total_g": 8,
+      "total_a": 5,
+      "total_pts": 13,
+      "total_pim": 32,
+      "sources": [
+        {
+          "source_id": "15454",
+          "source_name": "HEO AA-A",
+          "source_type": "league",
+          "gp": 17,
+          "g": 8,
+          "a": 5,
+          "pts": 13,
+          "pim": 18,
+          "game_logs": []
+        },
+        {
+          "source_id": "16601",
+          "source_name": "Coffey Cup",
+          "source_type": "tournament",
+          "gp": 3,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 14,
+          "game_logs": []
+        }
+      ]
+    },
+    {
       "name": "RYAN CUMMER",
       "team": "Kanata Blazers",
       "team_id": 533219,
@@ -42324,44 +42460,6 @@
       ]
     },
     {
-      "name": "GRAYSON HEWITT",
-      "team": "Rideau St Lawrence Kings",
-      "team_id": 533211,
-      "jersey": "34",
-      "position": "F",
-      "age": "U14",
-      "tier": "AA",
-      "total_gp": 20,
-      "total_g": 6,
-      "total_a": 7,
-      "total_pts": 13,
-      "total_pim": 4,
-      "sources": [
-        {
-          "source_id": "15454",
-          "source_name": "HEO AA-A",
-          "source_type": "league",
-          "gp": 15,
-          "g": 4,
-          "a": 7,
-          "pts": 11,
-          "pim": 4,
-          "game_logs": []
-        },
-        {
-          "source_id": "16601",
-          "source_name": "Coffey Cup",
-          "source_type": "tournament",
-          "gp": 5,
-          "g": 2,
-          "a": 0,
-          "pts": 2,
-          "pim": 0,
-          "game_logs": []
-        }
-      ]
-    },
-    {
       "name": "JACKSON KOSCH",
       "team": "Cumberland Jr Grads",
       "team_id": 533220,
@@ -42492,6 +42590,55 @@
           "g": 1,
           "a": 2,
           "pts": 3,
+          "pim": 4,
+          "game_logs": []
+        }
+      ]
+    },
+    {
+      "name": "EASTON AUDET",
+      "team": "Ottawa Valley Silver Seven",
+      "team_id": 533214,
+      "jersey": "17",
+      "position": "F",
+      "age": "U14",
+      "tier": "AA",
+      "total_gp": 27,
+      "total_g": 6,
+      "total_a": 7,
+      "total_pts": 13,
+      "total_pim": 18,
+      "sources": [
+        {
+          "source_id": "15454",
+          "source_name": "HEO AA-A",
+          "source_type": "league",
+          "gp": 17,
+          "g": 4,
+          "a": 5,
+          "pts": 9,
+          "pim": 10,
+          "game_logs": []
+        },
+        {
+          "source_id": "15746",
+          "source_name": "Mary Parkinson AA",
+          "source_type": "tournament",
+          "gp": 6,
+          "g": 2,
+          "a": 2,
+          "pts": 4,
+          "pim": 4,
+          "game_logs": []
+        },
+        {
+          "source_id": "16461",
+          "source_name": "Northumberland Silver Stick",
+          "source_type": "tournament",
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
           "pim": 4,
           "game_logs": []
         }
@@ -43362,21 +43509,21 @@
       "position": "F",
       "age": "U14",
       "tier": "AA",
-      "total_gp": 25,
+      "total_gp": 26,
       "total_g": 6,
       "total_a": 7,
       "total_pts": 13,
-      "total_pim": 14,
+      "total_pim": 18,
       "sources": [
         {
           "source_id": "15489",
           "source_name": "YSMHL AA",
           "source_type": "league",
-          "gp": 17,
+          "gp": 18,
           "g": 3,
           "a": 4,
           "pts": 7,
-          "pim": 12,
+          "pim": 16,
           "game_logs": []
         },
         {
@@ -44414,6 +44561,55 @@
       ]
     },
     {
+      "name": "LANDON COURNEYEA",
+      "team": "Glancaster Bombers",
+      "team_id": 534746,
+      "jersey": "77",
+      "position": "F",
+      "age": "U14",
+      "tier": "AA",
+      "total_gp": 19,
+      "total_g": 6,
+      "total_a": 7,
+      "total_pts": 13,
+      "total_pim": 14,
+      "sources": [
+        {
+          "source_id": "15497",
+          "source_name": "TCMHL AA",
+          "source_type": "league",
+          "gp": 18,
+          "g": 6,
+          "a": 7,
+          "pts": 13,
+          "pim": 14,
+          "game_logs": []
+        },
+        {
+          "source_id": "15556",
+          "source_name": "OMHA Ex Rep",
+          "source_type": "league",
+          "gp": 0,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 0,
+          "game_logs": []
+        },
+        {
+          "source_id": "15559",
+          "source_name": "Alliance Ex",
+          "source_type": "league",
+          "gp": 1,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 0,
+          "game_logs": []
+        }
+      ]
+    },
+    {
       "name": "ZAYDEN WOODS",
       "team": "Milton Winterhawks",
       "team_id": 534777,
@@ -44661,7 +44857,7 @@
       "position": "F",
       "age": "U11",
       "tier": "AA",
-      "total_gp": 24,
+      "total_gp": 25,
       "total_g": 8,
       "total_a": 5,
       "total_pts": 13,
@@ -44671,7 +44867,7 @@
           "source_id": "15497",
           "source_name": "TCMHL AA",
           "source_type": "league",
-          "gp": 19,
+          "gp": 20,
           "g": 5,
           "a": 5,
           "pts": 10,
@@ -44780,6 +44976,66 @@
           "a": 0,
           "pts": 0,
           "pim": 2,
+          "game_logs": []
+        }
+      ]
+    },
+    {
+      "name": "WILLIAM BUTLER",
+      "team": "Norfolk Knights",
+      "team_id": 537296,
+      "jersey": "68",
+      "position": "F",
+      "age": "U14",
+      "tier": "AA",
+      "total_gp": 27,
+      "total_g": 6,
+      "total_a": 7,
+      "total_pts": 13,
+      "total_pim": 10,
+      "sources": [
+        {
+          "source_id": "15497",
+          "source_name": "TCMHL AA",
+          "source_type": "league",
+          "gp": 20,
+          "g": 4,
+          "a": 5,
+          "pts": 9,
+          "pim": 8,
+          "game_logs": []
+        },
+        {
+          "source_id": "15556",
+          "source_name": "OMHA Ex Rep",
+          "source_type": "league",
+          "gp": 0,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 0,
+          "game_logs": []
+        },
+        {
+          "source_id": "15996",
+          "source_name": "Newmarket AA",
+          "source_type": "tournament",
+          "gp": 4,
+          "g": 1,
+          "a": 1,
+          "pts": 2,
+          "pim": 2,
+          "game_logs": []
+        },
+        {
+          "source_id": "16255",
+          "source_name": "Stratford Regional Silver Stick",
+          "source_type": "tournament",
+          "gp": 3,
+          "g": 1,
+          "a": 1,
+          "pts": 2,
+          "pim": 0,
           "game_logs": []
         }
       ]
@@ -44912,7 +45168,7 @@
       "position": "F",
       "age": "U11",
       "tier": "AA",
-      "total_gp": 24,
+      "total_gp": 25,
       "total_g": 4,
       "total_a": 9,
       "total_pts": 13,
@@ -44922,7 +45178,7 @@
           "source_id": "15497",
           "source_name": "TCMHL AA",
           "source_type": "league",
-          "gp": 19,
+          "gp": 20,
           "g": 4,
           "a": 5,
           "pts": 9,
@@ -45140,66 +45396,6 @@
           "a": 4,
           "pts": 6,
           "pim": 2,
-          "game_logs": []
-        }
-      ]
-    },
-    {
-      "name": "JACKSON OXFORD",
-      "team": "Norfolk Knights",
-      "team_id": 537296,
-      "jersey": "98",
-      "position": "F",
-      "age": "U14",
-      "tier": "AA",
-      "total_gp": 24,
-      "total_g": 4,
-      "total_a": 9,
-      "total_pts": 13,
-      "total_pim": 50,
-      "sources": [
-        {
-          "source_id": "15497",
-          "source_name": "TCMHL AA",
-          "source_type": "league",
-          "gp": 17,
-          "g": 1,
-          "a": 6,
-          "pts": 7,
-          "pim": 40,
-          "game_logs": []
-        },
-        {
-          "source_id": "15556",
-          "source_name": "OMHA Ex Rep",
-          "source_type": "league",
-          "gp": 0,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 0,
-          "game_logs": []
-        },
-        {
-          "source_id": "15996",
-          "source_name": "Newmarket AA",
-          "source_type": "tournament",
-          "gp": 4,
-          "g": 0,
-          "a": 2,
-          "pts": 2,
-          "pim": 6,
-          "game_logs": []
-        },
-        {
-          "source_id": "16255",
-          "source_name": "Stratford Regional Silver Stick",
-          "source_type": "tournament",
-          "gp": 3,
-          "g": 3,
-          "a": 1,
-          "pts": 4,
-          "pim": 4,
           "game_logs": []
         }
       ]
@@ -47035,55 +47231,6 @@
       ]
     },
     {
-      "name": "EASTON AUDET",
-      "team": "Ottawa Valley Silver Seven",
-      "team_id": 533214,
-      "jersey": "17",
-      "position": "F",
-      "age": "U14",
-      "tier": "AA",
-      "total_gp": 26,
-      "total_g": 6,
-      "total_a": 6,
-      "total_pts": 12,
-      "total_pim": 18,
-      "sources": [
-        {
-          "source_id": "15454",
-          "source_name": "HEO AA-A",
-          "source_type": "league",
-          "gp": 16,
-          "g": 4,
-          "a": 4,
-          "pts": 8,
-          "pim": 10,
-          "game_logs": []
-        },
-        {
-          "source_id": "15746",
-          "source_name": "Mary Parkinson AA",
-          "source_type": "tournament",
-          "gp": 6,
-          "g": 2,
-          "a": 2,
-          "pts": 4,
-          "pim": 4,
-          "game_logs": []
-        },
-        {
-          "source_id": "16461",
-          "source_name": "Northumberland Silver Stick",
-          "source_type": "tournament",
-          "gp": 4,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 4,
-          "game_logs": []
-        }
-      ]
-    },
-    {
       "name": "RYAN ROSS",
       "team": "Kanata Blazers",
       "team_id": 533186,
@@ -47646,6 +47793,55 @@
       ]
     },
     {
+      "name": "KIERAN GOLDSON",
+      "team": "Newmarket Renegades",
+      "team_id": 534100,
+      "jersey": "90",
+      "position": "F",
+      "age": "U14",
+      "tier": "AA",
+      "total_gp": 24,
+      "total_g": 6,
+      "total_a": 6,
+      "total_pts": 12,
+      "total_pim": 16,
+      "sources": [
+        {
+          "source_id": "15489",
+          "source_name": "YSMHL AA",
+          "source_type": "league",
+          "gp": 16,
+          "g": 3,
+          "a": 4,
+          "pts": 7,
+          "pim": 12,
+          "game_logs": []
+        },
+        {
+          "source_id": "15556",
+          "source_name": "OMHA Ex Rep",
+          "source_type": "league",
+          "gp": 2,
+          "g": 0,
+          "a": 1,
+          "pts": 1,
+          "pim": 4,
+          "game_logs": []
+        },
+        {
+          "source_id": "15996",
+          "source_name": "Newmarket AA",
+          "source_type": "tournament",
+          "gp": 6,
+          "g": 3,
+          "a": 1,
+          "pts": 4,
+          "pim": 0,
+          "game_logs": []
+        }
+      ]
+    },
+    {
       "name": "GRIFFYN MACKENZIE",
       "team": "South Simcoe Storm",
       "team_id": 534140,
@@ -48030,21 +48226,21 @@
       "position": "F",
       "age": "U14",
       "tier": "AA",
-      "total_gp": 25,
+      "total_gp": 26,
       "total_g": 3,
       "total_a": 9,
       "total_pts": 12,
-      "total_pim": 46,
+      "total_pim": 50,
       "sources": [
         {
           "source_id": "15489",
           "source_name": "YSMHL AA",
           "source_type": "league",
-          "gp": 17,
+          "gp": 18,
           "g": 2,
           "a": 2,
           "pts": 4,
-          "pim": 38,
+          "pim": 42,
           "game_logs": []
         },
         {
@@ -49000,6 +49196,55 @@
       ]
     },
     {
+      "name": "PATRICK CROUGH",
+      "team": "Glancaster Bombers",
+      "team_id": 534746,
+      "jersey": "29",
+      "position": "F",
+      "age": "U14",
+      "tier": "AA",
+      "total_gp": 19,
+      "total_g": 8,
+      "total_a": 4,
+      "total_pts": 12,
+      "total_pim": 12,
+      "sources": [
+        {
+          "source_id": "15497",
+          "source_name": "TCMHL AA",
+          "source_type": "league",
+          "gp": 18,
+          "g": 8,
+          "a": 4,
+          "pts": 12,
+          "pim": 12,
+          "game_logs": []
+        },
+        {
+          "source_id": "15556",
+          "source_name": "OMHA Ex Rep",
+          "source_type": "league",
+          "gp": 0,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 0,
+          "game_logs": []
+        },
+        {
+          "source_id": "15559",
+          "source_name": "Alliance Ex",
+          "source_type": "league",
+          "gp": 1,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 0,
+          "game_logs": []
+        }
+      ]
+    },
+    {
       "name": "COLBY POLIQUIN",
       "team": "West Niagara Flying Aces",
       "team_id": 534710,
@@ -49305,66 +49550,6 @@
           "g": 0,
           "a": 0,
           "pts": 0,
-          "pim": 0,
-          "game_logs": []
-        }
-      ]
-    },
-    {
-      "name": "WILLIAM BUTLER",
-      "team": "Norfolk Knights",
-      "team_id": 537296,
-      "jersey": "68",
-      "position": "F",
-      "age": "U14",
-      "tier": "AA",
-      "total_gp": 26,
-      "total_g": 5,
-      "total_a": 7,
-      "total_pts": 12,
-      "total_pim": 10,
-      "sources": [
-        {
-          "source_id": "15497",
-          "source_name": "TCMHL AA",
-          "source_type": "league",
-          "gp": 19,
-          "g": 3,
-          "a": 5,
-          "pts": 8,
-          "pim": 8,
-          "game_logs": []
-        },
-        {
-          "source_id": "15556",
-          "source_name": "OMHA Ex Rep",
-          "source_type": "league",
-          "gp": 0,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 0,
-          "game_logs": []
-        },
-        {
-          "source_id": "15996",
-          "source_name": "Newmarket AA",
-          "source_type": "tournament",
-          "gp": 4,
-          "g": 1,
-          "a": 1,
-          "pts": 2,
-          "pim": 2,
-          "game_logs": []
-        },
-        {
-          "source_id": "16255",
-          "source_name": "Stratford Regional Silver Stick",
-          "source_type": "tournament",
-          "gp": 3,
-          "g": 1,
-          "a": 1,
-          "pts": 2,
           "pim": 0,
           "game_logs": []
         }
@@ -50772,44 +50957,6 @@
       ]
     },
     {
-      "name": "KANE COOPER",
-      "team": "Rideau St Lawrence Kings",
-      "team_id": 533211,
-      "jersey": "7",
-      "position": "F",
-      "age": "U14",
-      "tier": "AA",
-      "total_gp": 19,
-      "total_g": 7,
-      "total_a": 4,
-      "total_pts": 11,
-      "total_pim": 28,
-      "sources": [
-        {
-          "source_id": "15454",
-          "source_name": "HEO AA-A",
-          "source_type": "league",
-          "gp": 16,
-          "g": 7,
-          "a": 4,
-          "pts": 11,
-          "pim": 14,
-          "game_logs": []
-        },
-        {
-          "source_id": "16601",
-          "source_name": "Coffey Cup",
-          "source_type": "tournament",
-          "gp": 3,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 14,
-          "game_logs": []
-        }
-      ]
-    },
-    {
       "name": "HITCHMAN HELMAN",
       "team": "Nepean Raiders",
       "team_id": 533185,
@@ -51224,21 +51371,21 @@
       "position": "F",
       "age": "U14",
       "tier": "AA",
-      "total_gp": 21,
+      "total_gp": 22,
       "total_g": 5,
       "total_a": 6,
       "total_pts": 11,
-      "total_pim": 18,
+      "total_pim": 20,
       "sources": [
         {
           "source_id": "15454",
           "source_name": "HEO AA-A",
           "source_type": "league",
-          "gp": 16,
+          "gp": 17,
           "g": 4,
           "a": 4,
           "pts": 8,
-          "pim": 6,
+          "pim": 8,
           "game_logs": []
         },
         {
@@ -51300,7 +51447,7 @@
       "position": "F",
       "age": "U14",
       "tier": "AA",
-      "total_gp": 21,
+      "total_gp": 22,
       "total_g": 9,
       "total_a": 2,
       "total_pts": 11,
@@ -51310,7 +51457,7 @@
           "source_id": "15454",
           "source_name": "HEO AA-A",
           "source_type": "league",
-          "gp": 16,
+          "gp": 17,
           "g": 6,
           "a": 2,
           "pts": 8,
@@ -51380,6 +51527,88 @@
       ]
     },
     {
+      "name": "JOSH MCCUTCHEON",
+      "team": "Collingwood Jr Blues",
+      "team_id": 534178,
+      "jersey": "89",
+      "position": "F",
+      "age": "U14",
+      "tier": "AA",
+      "total_gp": 28,
+      "total_g": 10,
+      "total_a": 1,
+      "total_pts": 11,
+      "total_pim": 34,
+      "sources": [
+        {
+          "source_id": "15489",
+          "source_name": "YSMHL AA",
+          "source_type": "league",
+          "gp": 16,
+          "g": 9,
+          "a": 1,
+          "pts": 10,
+          "pim": 26,
+          "game_logs": []
+        },
+        {
+          "source_id": "15556",
+          "source_name": "OMHA Ex Rep",
+          "source_type": "league",
+          "gp": 1,
+          "g": 1,
+          "a": 0,
+          "pts": 1,
+          "pim": 0,
+          "game_logs": []
+        },
+        {
+          "source_id": "15940",
+          "source_name": "TNT Early Bird",
+          "source_type": "tournament",
+          "gp": 1,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 2,
+          "game_logs": []
+        },
+        {
+          "source_id": "15940",
+          "source_name": "TNT Early Bird",
+          "source_type": "tournament",
+          "gp": 2,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 2,
+          "game_logs": []
+        },
+        {
+          "source_id": "16396",
+          "source_name": "Waterloo Memorial",
+          "source_type": "tournament",
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 2,
+          "game_logs": []
+        },
+        {
+          "source_id": "16902",
+          "source_name": "Adam Keunen Challenge",
+          "source_type": "tournament",
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 2,
+          "game_logs": []
+        }
+      ]
+    },
+    {
       "name": "RYDER EDWARDS",
       "team": "Collingwood Jr Blues",
       "team_id": 534178,
@@ -51387,7 +51616,7 @@
       "position": "F",
       "age": "U14",
       "tier": "AA",
-      "total_gp": 28,
+      "total_gp": 29,
       "total_g": 7,
       "total_a": 4,
       "total_pts": 11,
@@ -51397,7 +51626,7 @@
           "source_id": "15489",
           "source_name": "YSMHL AA",
           "source_type": "league",
-          "gp": 15,
+          "gp": 16,
           "g": 5,
           "a": 3,
           "pts": 8,
@@ -51971,7 +52200,7 @@
       "position": "F",
       "age": "U14",
       "tier": "AA",
-      "total_gp": 25,
+      "total_gp": 26,
       "total_g": 7,
       "total_a": 4,
       "total_pts": 11,
@@ -51981,7 +52210,7 @@
           "source_id": "15489",
           "source_name": "YSMHL AA",
           "source_type": "league",
-          "gp": 17,
+          "gp": 18,
           "g": 1,
           "a": 3,
           "pts": 4,
@@ -52640,55 +52869,6 @@
       ]
     },
     {
-      "name": "LANDON COURNEYEA",
-      "team": "Glancaster Bombers",
-      "team_id": 534746,
-      "jersey": "77",
-      "position": "F",
-      "age": "U14",
-      "tier": "AA",
-      "total_gp": 18,
-      "total_g": 5,
-      "total_a": 6,
-      "total_pts": 11,
-      "total_pim": 12,
-      "sources": [
-        {
-          "source_id": "15497",
-          "source_name": "TCMHL AA",
-          "source_type": "league",
-          "gp": 17,
-          "g": 5,
-          "a": 6,
-          "pts": 11,
-          "pim": 12,
-          "game_logs": []
-        },
-        {
-          "source_id": "15556",
-          "source_name": "OMHA Ex Rep",
-          "source_type": "league",
-          "gp": 0,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 0,
-          "game_logs": []
-        },
-        {
-          "source_id": "15559",
-          "source_name": "Alliance Ex",
-          "source_type": "league",
-          "gp": 1,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 0,
-          "game_logs": []
-        }
-      ]
-    },
-    {
       "name": "DUSTIN BROWN",
       "team": "Guelph Gryphons",
       "team_id": 534702,
@@ -52902,6 +53082,55 @@
           "a": 0,
           "pts": 0,
           "pim": 0,
+          "game_logs": []
+        }
+      ]
+    },
+    {
+      "name": "NATHAN STRACHAN",
+      "team": "Niagara Falls Canucks",
+      "team_id": 534795,
+      "jersey": "65",
+      "position": "F",
+      "age": "U11",
+      "tier": "AA",
+      "total_gp": 25,
+      "total_g": 5,
+      "total_a": 6,
+      "total_pts": 11,
+      "total_pim": 44,
+      "sources": [
+        {
+          "source_id": "15497",
+          "source_name": "TCMHL AA",
+          "source_type": "league",
+          "gp": 20,
+          "g": 5,
+          "a": 4,
+          "pts": 9,
+          "pim": 34,
+          "game_logs": []
+        },
+        {
+          "source_id": "15556",
+          "source_name": "OMHA Ex Rep",
+          "source_type": "league",
+          "gp": 1,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 2,
+          "game_logs": []
+        },
+        {
+          "source_id": "15764",
+          "source_name": "St. Catharines Early Bird AA",
+          "source_type": "tournament",
+          "gp": 4,
+          "g": 0,
+          "a": 2,
+          "pts": 2,
+          "pim": 8,
           "game_logs": []
         }
       ]
@@ -55980,6 +56209,55 @@
       ]
     },
     {
+      "name": "LIAM PULFER",
+      "team": "Ottawa Valley Silver Seven",
+      "team_id": 533214,
+      "jersey": "10",
+      "position": "F",
+      "age": "U14",
+      "tier": "AA",
+      "total_gp": 27,
+      "total_g": 5,
+      "total_a": 5,
+      "total_pts": 10,
+      "total_pim": 12,
+      "sources": [
+        {
+          "source_id": "15454",
+          "source_name": "HEO AA-A",
+          "source_type": "league",
+          "gp": 17,
+          "g": 4,
+          "a": 4,
+          "pts": 8,
+          "pim": 6,
+          "game_logs": []
+        },
+        {
+          "source_id": "15746",
+          "source_name": "Mary Parkinson AA",
+          "source_type": "tournament",
+          "gp": 6,
+          "g": 1,
+          "a": 1,
+          "pts": 2,
+          "pim": 6,
+          "game_logs": []
+        },
+        {
+          "source_id": "16461",
+          "source_name": "Northumberland Silver Stick",
+          "source_type": "tournament",
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 0,
+          "game_logs": []
+        }
+      ]
+    },
+    {
       "name": "PATRICK SLOAN",
       "team": "Ottawa Sting",
       "team_id": 533216,
@@ -56274,6 +56552,55 @@
       ]
     },
     {
+      "name": "MILLER BRADLEY",
+      "team": "Ottawa Valley Silver Seven",
+      "team_id": 533214,
+      "jersey": "5",
+      "position": "F",
+      "age": "U14",
+      "tier": "AA",
+      "total_gp": 27,
+      "total_g": 4,
+      "total_a": 6,
+      "total_pts": 10,
+      "total_pim": 16,
+      "sources": [
+        {
+          "source_id": "15454",
+          "source_name": "HEO AA-A",
+          "source_type": "league",
+          "gp": 17,
+          "g": 2,
+          "a": 3,
+          "pts": 5,
+          "pim": 8,
+          "game_logs": []
+        },
+        {
+          "source_id": "15746",
+          "source_name": "Mary Parkinson AA",
+          "source_type": "tournament",
+          "gp": 6,
+          "g": 1,
+          "a": 3,
+          "pts": 4,
+          "pim": 8,
+          "game_logs": []
+        },
+        {
+          "source_id": "16461",
+          "source_name": "Northumberland Silver Stick",
+          "source_type": "tournament",
+          "gp": 4,
+          "g": 1,
+          "a": 0,
+          "pts": 1,
+          "pim": 0,
+          "game_logs": []
+        }
+      ]
+    },
+    {
       "name": "ASHTON CHARBONNEAU",
       "team": "Cumberland Jr Grads",
       "team_id": 533187,
@@ -56379,21 +56706,21 @@
       "position": "F",
       "age": "U14",
       "tier": "AA",
-      "total_gp": 26,
+      "total_gp": 27,
       "total_g": 2,
       "total_a": 8,
       "total_pts": 10,
-      "total_pim": 2,
+      "total_pim": 4,
       "sources": [
         {
           "source_id": "15454",
           "source_name": "HEO AA-A",
           "source_type": "league",
-          "gp": 16,
+          "gp": 17,
           "g": 1,
           "a": 2,
           "pts": 3,
-          "pim": 2,
+          "pim": 4,
           "game_logs": []
         },
         {
@@ -56547,88 +56874,6 @@
           "a": 0,
           "pts": 0,
           "pim": 0,
-          "game_logs": []
-        }
-      ]
-    },
-    {
-      "name": "JOSH MCCUTCHEON",
-      "team": "Collingwood Jr Blues",
-      "team_id": 534178,
-      "jersey": "89",
-      "position": "F",
-      "age": "U14",
-      "tier": "AA",
-      "total_gp": 27,
-      "total_g": 9,
-      "total_a": 1,
-      "total_pts": 10,
-      "total_pim": 32,
-      "sources": [
-        {
-          "source_id": "15489",
-          "source_name": "YSMHL AA",
-          "source_type": "league",
-          "gp": 15,
-          "g": 8,
-          "a": 1,
-          "pts": 9,
-          "pim": 24,
-          "game_logs": []
-        },
-        {
-          "source_id": "15556",
-          "source_name": "OMHA Ex Rep",
-          "source_type": "league",
-          "gp": 1,
-          "g": 1,
-          "a": 0,
-          "pts": 1,
-          "pim": 0,
-          "game_logs": []
-        },
-        {
-          "source_id": "15940",
-          "source_name": "TNT Early Bird",
-          "source_type": "tournament",
-          "gp": 1,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 2,
-          "game_logs": []
-        },
-        {
-          "source_id": "15940",
-          "source_name": "TNT Early Bird",
-          "source_type": "tournament",
-          "gp": 2,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 2,
-          "game_logs": []
-        },
-        {
-          "source_id": "16396",
-          "source_name": "Waterloo Memorial",
-          "source_type": "tournament",
-          "gp": 4,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 2,
-          "game_logs": []
-        },
-        {
-          "source_id": "16902",
-          "source_name": "Adam Keunen Challenge",
-          "source_type": "tournament",
-          "gp": 4,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 2,
           "game_logs": []
         }
       ]
@@ -57207,6 +57452,77 @@
       ]
     },
     {
+      "name": "ROSS BECHTEL",
+      "team": "Collingwood Jr Blues",
+      "team_id": 534178,
+      "jersey": "7",
+      "position": "F",
+      "age": "U14",
+      "tier": "AA",
+      "total_gp": 29,
+      "total_g": 5,
+      "total_a": 5,
+      "total_pts": 10,
+      "total_pim": 20,
+      "sources": [
+        {
+          "source_id": "15489",
+          "source_name": "YSMHL AA",
+          "source_type": "league",
+          "gp": 16,
+          "g": 3,
+          "a": 3,
+          "pts": 6,
+          "pim": 14,
+          "game_logs": []
+        },
+        {
+          "source_id": "15556",
+          "source_name": "OMHA Ex Rep",
+          "source_type": "league",
+          "gp": 1,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 0,
+          "game_logs": []
+        },
+        {
+          "source_id": "15940",
+          "source_name": "TNT Early Bird",
+          "source_type": "tournament",
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 0,
+          "game_logs": []
+        },
+        {
+          "source_id": "16396",
+          "source_name": "Waterloo Memorial",
+          "source_type": "tournament",
+          "gp": 4,
+          "g": 2,
+          "a": 1,
+          "pts": 3,
+          "pim": 4,
+          "game_logs": []
+        },
+        {
+          "source_id": "16902",
+          "source_name": "Adam Keunen Challenge",
+          "source_type": "tournament",
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts": 1,
+          "pim": 2,
+          "game_logs": []
+        }
+      ]
+    },
+    {
       "name": "CALE BEECH",
       "team": "TNT Tornados",
       "team_id": 534103,
@@ -57382,55 +57698,6 @@
           "a": 0,
           "pts": 2,
           "pim": 2,
-          "game_logs": []
-        }
-      ]
-    },
-    {
-      "name": "KIERAN GOLDSON",
-      "team": "Newmarket Renegades",
-      "team_id": 534100,
-      "jersey": "90",
-      "position": "F",
-      "age": "U14",
-      "tier": "AA",
-      "total_gp": 23,
-      "total_g": 5,
-      "total_a": 5,
-      "total_pts": 10,
-      "total_pim": 16,
-      "sources": [
-        {
-          "source_id": "15489",
-          "source_name": "YSMHL AA",
-          "source_type": "league",
-          "gp": 15,
-          "g": 2,
-          "a": 3,
-          "pts": 5,
-          "pim": 12,
-          "game_logs": []
-        },
-        {
-          "source_id": "15556",
-          "source_name": "OMHA Ex Rep",
-          "source_type": "league",
-          "gp": 2,
-          "g": 0,
-          "a": 1,
-          "pts": 1,
-          "pim": 4,
-          "game_logs": []
-        },
-        {
-          "source_id": "15996",
-          "source_name": "Newmarket AA",
-          "source_type": "tournament",
-          "gp": 6,
-          "g": 3,
-          "a": 1,
-          "pts": 4,
-          "pim": 0,
           "game_logs": []
         }
       ]
@@ -58942,55 +59209,6 @@
       ]
     },
     {
-      "name": "PATRICK CROUGH",
-      "team": "Glancaster Bombers",
-      "team_id": 534746,
-      "jersey": "29",
-      "position": "F",
-      "age": "U14",
-      "tier": "AA",
-      "total_gp": 18,
-      "total_g": 7,
-      "total_a": 3,
-      "total_pts": 10,
-      "total_pim": 12,
-      "sources": [
-        {
-          "source_id": "15497",
-          "source_name": "TCMHL AA",
-          "source_type": "league",
-          "gp": 17,
-          "g": 7,
-          "a": 3,
-          "pts": 10,
-          "pim": 12,
-          "game_logs": []
-        },
-        {
-          "source_id": "15556",
-          "source_name": "OMHA Ex Rep",
-          "source_type": "league",
-          "gp": 0,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 0,
-          "game_logs": []
-        },
-        {
-          "source_id": "15559",
-          "source_name": "Alliance Ex",
-          "source_type": "league",
-          "gp": 1,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 0,
-          "game_logs": []
-        }
-      ]
-    },
-    {
       "name": "BRADY TOTH",
       "team": "Oakville Rangers",
       "team_id": 537295,
@@ -59264,55 +59482,6 @@
           "a": 0,
           "pts": 2,
           "pim": 0,
-          "game_logs": []
-        }
-      ]
-    },
-    {
-      "name": "NATHAN STRACHAN",
-      "team": "Niagara Falls Canucks",
-      "team_id": 534795,
-      "jersey": "65",
-      "position": "F",
-      "age": "U11",
-      "tier": "AA",
-      "total_gp": 24,
-      "total_g": 5,
-      "total_a": 5,
-      "total_pts": 10,
-      "total_pim": 42,
-      "sources": [
-        {
-          "source_id": "15497",
-          "source_name": "TCMHL AA",
-          "source_type": "league",
-          "gp": 19,
-          "g": 5,
-          "a": 3,
-          "pts": 8,
-          "pim": 32,
-          "game_logs": []
-        },
-        {
-          "source_id": "15556",
-          "source_name": "OMHA Ex Rep",
-          "source_type": "league",
-          "gp": 1,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 2,
-          "game_logs": []
-        },
-        {
-          "source_id": "15764",
-          "source_name": "St. Catharines Early Bird AA",
-          "source_type": "tournament",
-          "gp": 4,
-          "g": 0,
-          "a": 2,
-          "pts": 2,
-          "pim": 8,
           "game_logs": []
         }
       ]
@@ -59631,7 +59800,7 @@
       "position": "F",
       "age": "U11",
       "tier": "AA",
-      "total_gp": 28,
+      "total_gp": 29,
       "total_g": 6,
       "total_a": 4,
       "total_pts": 10,
@@ -59641,7 +59810,7 @@
           "source_id": "15497",
           "source_name": "TCMHL AA",
           "source_type": "league",
-          "gp": 18,
+          "gp": 19,
           "g": 4,
           "a": 2,
           "pts": 6,
@@ -59893,7 +60062,7 @@
       "position": "F",
       "age": "U11",
       "tier": "AA",
-      "total_gp": 22,
+      "total_gp": 23,
       "total_g": 8,
       "total_a": 2,
       "total_pts": 10,
@@ -59903,7 +60072,7 @@
           "source_id": "15497",
           "source_name": "TCMHL AA",
           "source_type": "league",
-          "gp": 17,
+          "gp": 18,
           "g": 3,
           "a": 2,
           "pts": 5,
@@ -61730,6 +61899,44 @@
       ]
     },
     {
+      "name": "BRYSON KITTLE",
+      "team": "Rideau St Lawrence Kings",
+      "team_id": 533211,
+      "jersey": "8",
+      "position": "F",
+      "age": "U14",
+      "tier": "AA",
+      "total_gp": 22,
+      "total_g": 1,
+      "total_a": 8,
+      "total_pts": 9,
+      "total_pim": 4,
+      "sources": [
+        {
+          "source_id": "15454",
+          "source_name": "HEO AA-A",
+          "source_type": "league",
+          "gp": 17,
+          "g": 1,
+          "a": 8,
+          "pts": 9,
+          "pim": 4,
+          "game_logs": []
+        },
+        {
+          "source_id": "16601",
+          "source_name": "Coffey Cup",
+          "source_type": "tournament",
+          "gp": 5,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 0,
+          "game_logs": []
+        }
+      ]
+    },
+    {
       "name": "LOGAN MAY",
       "team": "Ottawa Sting",
       "team_id": 533216,
@@ -62023,55 +62230,6 @@
       ]
     },
     {
-      "name": "LIAM PULFER",
-      "team": "Ottawa Valley Silver Seven",
-      "team_id": 533214,
-      "jersey": "10",
-      "position": "F",
-      "age": "U14",
-      "tier": "AA",
-      "total_gp": 26,
-      "total_g": 5,
-      "total_a": 4,
-      "total_pts": 9,
-      "total_pim": 12,
-      "sources": [
-        {
-          "source_id": "15454",
-          "source_name": "HEO AA-A",
-          "source_type": "league",
-          "gp": 16,
-          "g": 4,
-          "a": 3,
-          "pts": 7,
-          "pim": 6,
-          "game_logs": []
-        },
-        {
-          "source_id": "15746",
-          "source_name": "Mary Parkinson AA",
-          "source_type": "tournament",
-          "gp": 6,
-          "g": 1,
-          "a": 1,
-          "pts": 2,
-          "pim": 6,
-          "game_logs": []
-        },
-        {
-          "source_id": "16461",
-          "source_name": "Northumberland Silver Stick",
-          "source_type": "tournament",
-          "gp": 4,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 0,
-          "game_logs": []
-        }
-      ]
-    },
-    {
       "name": "JACK SCHILKIE",
       "team": "Upper Ottawa Valley Aces",
       "team_id": 533215,
@@ -62186,55 +62344,6 @@
           "g": 2,
           "a": 2,
           "pts": 4,
-          "pim": 0,
-          "game_logs": []
-        }
-      ]
-    },
-    {
-      "name": "MILLER BRADLEY",
-      "team": "Ottawa Valley Silver Seven",
-      "team_id": 533214,
-      "jersey": "5",
-      "position": "F",
-      "age": "U14",
-      "tier": "AA",
-      "total_gp": 26,
-      "total_g": 3,
-      "total_a": 6,
-      "total_pts": 9,
-      "total_pim": 16,
-      "sources": [
-        {
-          "source_id": "15454",
-          "source_name": "HEO AA-A",
-          "source_type": "league",
-          "gp": 16,
-          "g": 1,
-          "a": 3,
-          "pts": 4,
-          "pim": 8,
-          "game_logs": []
-        },
-        {
-          "source_id": "15746",
-          "source_name": "Mary Parkinson AA",
-          "source_type": "tournament",
-          "gp": 6,
-          "g": 1,
-          "a": 3,
-          "pts": 4,
-          "pim": 8,
-          "game_logs": []
-        },
-        {
-          "source_id": "16461",
-          "source_name": "Northumberland Silver Stick",
-          "source_type": "tournament",
-          "gp": 4,
-          "g": 1,
-          "a": 0,
-          "pts": 1,
           "pim": 0,
           "game_logs": []
         }
@@ -62679,7 +62788,7 @@
       "position": "F",
       "age": "U14",
       "tier": "AA",
-      "total_gp": 25,
+      "total_gp": 26,
       "total_g": 5,
       "total_a": 4,
       "total_pts": 9,
@@ -62689,7 +62798,7 @@
           "source_id": "15489",
           "source_name": "YSMHL AA",
           "source_type": "league",
-          "gp": 17,
+          "gp": 18,
           "g": 3,
           "a": 3,
           "pts": 6,
@@ -62923,77 +63032,6 @@
       ]
     },
     {
-      "name": "ROSS BECHTEL",
-      "team": "Collingwood Jr Blues",
-      "team_id": 534178,
-      "jersey": "7",
-      "position": "F",
-      "age": "U14",
-      "tier": "AA",
-      "total_gp": 28,
-      "total_g": 4,
-      "total_a": 5,
-      "total_pts": 9,
-      "total_pim": 18,
-      "sources": [
-        {
-          "source_id": "15489",
-          "source_name": "YSMHL AA",
-          "source_type": "league",
-          "gp": 15,
-          "g": 2,
-          "a": 3,
-          "pts": 5,
-          "pim": 12,
-          "game_logs": []
-        },
-        {
-          "source_id": "15556",
-          "source_name": "OMHA Ex Rep",
-          "source_type": "league",
-          "gp": 1,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 0,
-          "game_logs": []
-        },
-        {
-          "source_id": "15940",
-          "source_name": "TNT Early Bird",
-          "source_type": "tournament",
-          "gp": 4,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 0,
-          "game_logs": []
-        },
-        {
-          "source_id": "16396",
-          "source_name": "Waterloo Memorial",
-          "source_type": "tournament",
-          "gp": 4,
-          "g": 2,
-          "a": 1,
-          "pts": 3,
-          "pim": 4,
-          "game_logs": []
-        },
-        {
-          "source_id": "16902",
-          "source_name": "Adam Keunen Challenge",
-          "source_type": "tournament",
-          "gp": 4,
-          "g": 0,
-          "a": 1,
-          "pts": 1,
-          "pim": 2,
-          "game_logs": []
-        }
-      ]
-    },
-    {
       "name": "EASTON DUNN",
       "team": "Collingwood Jr Blues",
       "team_id": 534175,
@@ -63143,7 +63181,7 @@
       "position": "F",
       "age": "U14",
       "tier": "AA",
-      "total_gp": 25,
+      "total_gp": 26,
       "total_g": 3,
       "total_a": 6,
       "total_pts": 9,
@@ -63153,7 +63191,7 @@
           "source_id": "15489",
           "source_name": "YSMHL AA",
           "source_type": "league",
-          "gp": 17,
+          "gp": 18,
           "g": 2,
           "a": 2,
           "pts": 4,
@@ -64762,6 +64800,55 @@
           "g": 0,
           "a": 1,
           "pts": 1,
+          "pim": 0,
+          "game_logs": []
+        }
+      ]
+    },
+    {
+      "name": "DEACON KRAAY",
+      "team": "Glancaster Bombers",
+      "team_id": 534746,
+      "jersey": "48",
+      "position": "F",
+      "age": "U14",
+      "tier": "AA",
+      "total_gp": 19,
+      "total_g": 2,
+      "total_a": 7,
+      "total_pts": 9,
+      "total_pim": 14,
+      "sources": [
+        {
+          "source_id": "15497",
+          "source_name": "TCMHL AA",
+          "source_type": "league",
+          "gp": 18,
+          "g": 2,
+          "a": 7,
+          "pts": 9,
+          "pim": 14,
+          "game_logs": []
+        },
+        {
+          "source_id": "15556",
+          "source_name": "OMHA Ex Rep",
+          "source_type": "league",
+          "gp": 0,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 0,
+          "game_logs": []
+        },
+        {
+          "source_id": "15559",
+          "source_name": "Alliance Ex",
+          "source_type": "league",
+          "gp": 1,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
           "pim": 0,
           "game_logs": []
         }
@@ -69193,6 +69280,44 @@
       ]
     },
     {
+      "name": "JAX DECRISTOFORO",
+      "team": "Rideau St Lawrence Kings",
+      "team_id": 533211,
+      "jersey": "12",
+      "position": "F",
+      "age": "U14",
+      "tier": "AA",
+      "total_gp": 22,
+      "total_g": 4,
+      "total_a": 4,
+      "total_pts": 8,
+      "total_pim": 16,
+      "sources": [
+        {
+          "source_id": "15454",
+          "source_name": "HEO AA-A",
+          "source_type": "league",
+          "gp": 17,
+          "g": 3,
+          "a": 4,
+          "pts": 7,
+          "pim": 10,
+          "game_logs": []
+        },
+        {
+          "source_id": "16601",
+          "source_name": "Coffey Cup",
+          "source_type": "tournament",
+          "gp": 5,
+          "g": 1,
+          "a": 0,
+          "pts": 1,
+          "pim": 6,
+          "game_logs": []
+        }
+      ]
+    },
+    {
       "name": "WILLIAM O'CONNELL",
       "team": "Ottawa Sting",
       "team_id": 533216,
@@ -69340,6 +69465,44 @@
           "a": 1,
           "pts": 3,
           "pim": 2,
+          "game_logs": []
+        }
+      ]
+    },
+    {
+      "name": "GRAYSON DURANT",
+      "team": "Rideau St Lawrence Kings",
+      "team_id": 533211,
+      "jersey": "21",
+      "position": "F",
+      "age": "U14",
+      "tier": "AA",
+      "total_gp": 21,
+      "total_g": 1,
+      "total_a": 7,
+      "total_pts": 8,
+      "total_pim": 22,
+      "sources": [
+        {
+          "source_id": "15454",
+          "source_name": "HEO AA-A",
+          "source_type": "league",
+          "gp": 16,
+          "g": 1,
+          "a": 4,
+          "pts": 5,
+          "pim": 16,
+          "game_logs": []
+        },
+        {
+          "source_id": "16601",
+          "source_name": "Coffey Cup",
+          "source_type": "tournament",
+          "gp": 5,
+          "g": 0,
+          "a": 3,
+          "pts": 3,
+          "pim": 6,
           "game_logs": []
         }
       ]
@@ -69884,6 +70047,77 @@
       ]
     },
     {
+      "name": "FRASER THOMPSON",
+      "team": "Collingwood Jr Blues",
+      "team_id": 534178,
+      "jersey": "48",
+      "position": "F",
+      "age": "U14",
+      "tier": "AA",
+      "total_gp": 26,
+      "total_g": 0,
+      "total_a": 8,
+      "total_pts": 8,
+      "total_pim": 16,
+      "sources": [
+        {
+          "source_id": "15489",
+          "source_name": "YSMHL AA",
+          "source_type": "league",
+          "gp": 15,
+          "g": 0,
+          "a": 7,
+          "pts": 7,
+          "pim": 16,
+          "game_logs": []
+        },
+        {
+          "source_id": "15556",
+          "source_name": "OMHA Ex Rep",
+          "source_type": "league",
+          "gp": 1,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 0,
+          "game_logs": []
+        },
+        {
+          "source_id": "15940",
+          "source_name": "TNT Early Bird",
+          "source_type": "tournament",
+          "gp": 2,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 0,
+          "game_logs": []
+        },
+        {
+          "source_id": "16396",
+          "source_name": "Waterloo Memorial",
+          "source_type": "tournament",
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts": 1,
+          "pim": 0,
+          "game_logs": []
+        },
+        {
+          "source_id": "16902",
+          "source_name": "Adam Keunen Challenge",
+          "source_type": "tournament",
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 0,
+          "game_logs": []
+        }
+      ]
+    },
+    {
       "name": "CADEN ADAMSON",
       "team": "Upper York Admirals",
       "team_id": 534145,
@@ -70119,6 +70353,77 @@
           "a": 0,
           "pts": 0,
           "pim": 8,
+          "game_logs": []
+        }
+      ]
+    },
+    {
+      "name": "ETHAN JIBB",
+      "team": "Collingwood Jr Blues",
+      "team_id": 534178,
+      "jersey": "4",
+      "position": "F",
+      "age": "U14",
+      "tier": "AA",
+      "total_gp": 29,
+      "total_g": 4,
+      "total_a": 4,
+      "total_pts": 8,
+      "total_pim": 2,
+      "sources": [
+        {
+          "source_id": "15489",
+          "source_name": "YSMHL AA",
+          "source_type": "league",
+          "gp": 16,
+          "g": 3,
+          "a": 3,
+          "pts": 6,
+          "pim": 0,
+          "game_logs": []
+        },
+        {
+          "source_id": "15556",
+          "source_name": "OMHA Ex Rep",
+          "source_type": "league",
+          "gp": 1,
+          "g": 0,
+          "a": 1,
+          "pts": 1,
+          "pim": 0,
+          "game_logs": []
+        },
+        {
+          "source_id": "15940",
+          "source_name": "TNT Early Bird",
+          "source_type": "tournament",
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 0,
+          "game_logs": []
+        },
+        {
+          "source_id": "16396",
+          "source_name": "Waterloo Memorial",
+          "source_type": "tournament",
+          "gp": 4,
+          "g": 1,
+          "a": 0,
+          "pts": 1,
+          "pim": 2,
+          "game_logs": []
+        },
+        {
+          "source_id": "16902",
+          "source_name": "Adam Keunen Challenge",
+          "source_type": "tournament",
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 0,
           "game_logs": []
         }
       ]
@@ -70692,6 +70997,77 @@
           "a": 2,
           "pts": 2,
           "pim": 0,
+          "game_logs": []
+        }
+      ]
+    },
+    {
+      "name": "PARKER YASKOVITCH",
+      "team": "Collingwood Jr Blues",
+      "team_id": 534178,
+      "jersey": "17",
+      "position": "F",
+      "age": "U14",
+      "tier": "AA",
+      "total_gp": 26,
+      "total_g": 6,
+      "total_a": 2,
+      "total_pts": 8,
+      "total_pim": 30,
+      "sources": [
+        {
+          "source_id": "15489",
+          "source_name": "YSMHL AA",
+          "source_type": "league",
+          "gp": 13,
+          "g": 3,
+          "a": 2,
+          "pts": 5,
+          "pim": 16,
+          "game_logs": []
+        },
+        {
+          "source_id": "15556",
+          "source_name": "OMHA Ex Rep",
+          "source_type": "league",
+          "gp": 1,
+          "g": 1,
+          "a": 0,
+          "pts": 1,
+          "pim": 2,
+          "game_logs": []
+        },
+        {
+          "source_id": "15940",
+          "source_name": "TNT Early Bird",
+          "source_type": "tournament",
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 2,
+          "game_logs": []
+        },
+        {
+          "source_id": "16396",
+          "source_name": "Waterloo Memorial",
+          "source_type": "tournament",
+          "gp": 4,
+          "g": 2,
+          "a": 0,
+          "pts": 2,
+          "pim": 4,
+          "game_logs": []
+        },
+        {
+          "source_id": "16902",
+          "source_name": "Adam Keunen Challenge",
+          "source_type": "tournament",
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 6,
           "game_logs": []
         }
       ]
@@ -71930,55 +72306,6 @@
       ]
     },
     {
-      "name": "DEACON KRAAY",
-      "team": "Glancaster Bombers",
-      "team_id": 534746,
-      "jersey": "48",
-      "position": "F",
-      "age": "U14",
-      "tier": "AA",
-      "total_gp": 18,
-      "total_g": 1,
-      "total_a": 7,
-      "total_pts": 8,
-      "total_pim": 12,
-      "sources": [
-        {
-          "source_id": "15497",
-          "source_name": "TCMHL AA",
-          "source_type": "league",
-          "gp": 17,
-          "g": 1,
-          "a": 7,
-          "pts": 8,
-          "pim": 12,
-          "game_logs": []
-        },
-        {
-          "source_id": "15556",
-          "source_name": "OMHA Ex Rep",
-          "source_type": "league",
-          "gp": 0,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 0,
-          "game_logs": []
-        },
-        {
-          "source_id": "15559",
-          "source_name": "Alliance Ex",
-          "source_type": "league",
-          "gp": 1,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 0,
-          "game_logs": []
-        }
-      ]
-    },
-    {
       "name": "JOSHUA MERCANTI",
       "team": "Burlington Eagles",
       "team_id": 534747,
@@ -72684,7 +73011,7 @@
       "position": "F",
       "age": "U14",
       "tier": "AA",
-      "total_gp": 26,
+      "total_gp": 27,
       "total_g": 3,
       "total_a": 5,
       "total_pts": 8,
@@ -72694,7 +73021,7 @@
           "source_id": "15497",
           "source_name": "TCMHL AA",
           "source_type": "league",
-          "gp": 19,
+          "gp": 20,
           "g": 2,
           "a": 5,
           "pts": 7,
@@ -73066,7 +73393,7 @@
       "position": "F",
       "age": "U11",
       "tier": "AA",
-      "total_gp": 28,
+      "total_gp": 29,
       "total_g": 3,
       "total_a": 5,
       "total_pts": 8,
@@ -73076,7 +73403,7 @@
           "source_id": "15497",
           "source_name": "TCMHL AA",
           "source_type": "league",
-          "gp": 18,
+          "gp": 19,
           "g": 2,
           "a": 4,
           "pts": 6,
@@ -73112,6 +73439,66 @@
           "gp": 4,
           "g": 1,
           "a": 0,
+          "pts": 1,
+          "pim": 0,
+          "game_logs": []
+        }
+      ]
+    },
+    {
+      "name": "NOLAN MARTIN",
+      "team": "Norfolk Knights",
+      "team_id": 537296,
+      "jersey": "16",
+      "position": "F",
+      "age": "U14",
+      "tier": "AA",
+      "total_gp": 25,
+      "total_g": 2,
+      "total_a": 6,
+      "total_pts": 8,
+      "total_pim": 46,
+      "sources": [
+        {
+          "source_id": "15497",
+          "source_name": "TCMHL AA",
+          "source_type": "league",
+          "gp": 18,
+          "g": 2,
+          "a": 4,
+          "pts": 6,
+          "pim": 22,
+          "game_logs": []
+        },
+        {
+          "source_id": "15556",
+          "source_name": "OMHA Ex Rep",
+          "source_type": "league",
+          "gp": 0,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 0,
+          "game_logs": []
+        },
+        {
+          "source_id": "15996",
+          "source_name": "Newmarket AA",
+          "source_type": "tournament",
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts": 1,
+          "pim": 24,
+          "game_logs": []
+        },
+        {
+          "source_id": "16255",
+          "source_name": "Stratford Regional Silver Stick",
+          "source_type": "tournament",
+          "gp": 3,
+          "g": 0,
+          "a": 1,
           "pts": 1,
           "pim": 0,
           "game_logs": []
@@ -73907,7 +74294,7 @@
       "position": "F",
       "age": "U14",
       "tier": "AA",
-      "total_gp": 23,
+      "total_gp": 24,
       "total_g": 4,
       "total_a": 4,
       "total_pts": 8,
@@ -73917,7 +74304,7 @@
           "source_id": "15497",
           "source_name": "TCMHL AA",
           "source_type": "league",
-          "gp": 16,
+          "gp": 17,
           "g": 2,
           "a": 3,
           "pts": 5,
@@ -73967,7 +74354,7 @@
       "position": "F",
       "age": "U11",
       "tier": "AA",
-      "total_gp": 28,
+      "total_gp": 29,
       "total_g": 5,
       "total_a": 3,
       "total_pts": 8,
@@ -73977,7 +74364,7 @@
           "source_id": "15497",
           "source_name": "TCMHL AA",
           "source_type": "league",
-          "gp": 18,
+          "gp": 19,
           "g": 3,
           "a": 2,
           "pts": 5,
@@ -76657,7 +77044,7 @@
       "name": "JAKE NANTEL",
       "team": "Eastern Ontario Cobras",
       "team_id": 533213,
-      "jersey": "24",
+      "jersey": "16",
       "position": "F",
       "age": "U14",
       "tier": "AA",
@@ -76838,44 +77225,6 @@
       ]
     },
     {
-      "name": "BRYSON KITTLE",
-      "team": "Rideau St Lawrence Kings",
-      "team_id": 533211,
-      "jersey": "8",
-      "position": "F",
-      "age": "U14",
-      "tier": "AA",
-      "total_gp": 21,
-      "total_g": 1,
-      "total_a": 6,
-      "total_pts": 7,
-      "total_pim": 4,
-      "sources": [
-        {
-          "source_id": "15454",
-          "source_name": "HEO AA-A",
-          "source_type": "league",
-          "gp": 16,
-          "g": 1,
-          "a": 6,
-          "pts": 7,
-          "pim": 4,
-          "game_logs": []
-        },
-        {
-          "source_id": "16601",
-          "source_name": "Coffey Cup",
-          "source_type": "tournament",
-          "gp": 5,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 0,
-          "game_logs": []
-        }
-      ]
-    },
-    {
       "name": "EVADER PORTER",
       "team": "Nepean Raiders",
       "team_id": 533185,
@@ -76925,44 +77274,6 @@
           "a": 3,
           "pts": 7,
           "pim": 10,
-          "game_logs": []
-        }
-      ]
-    },
-    {
-      "name": "JAX DECRISTOFORO",
-      "team": "Rideau St Lawrence Kings",
-      "team_id": 533211,
-      "jersey": "12",
-      "position": "F",
-      "age": "U14",
-      "tier": "AA",
-      "total_gp": 21,
-      "total_g": 4,
-      "total_a": 3,
-      "total_pts": 7,
-      "total_pim": 16,
-      "sources": [
-        {
-          "source_id": "15454",
-          "source_name": "HEO AA-A",
-          "source_type": "league",
-          "gp": 16,
-          "g": 3,
-          "a": 3,
-          "pts": 6,
-          "pim": 10,
-          "game_logs": []
-        },
-        {
-          "source_id": "16601",
-          "source_name": "Coffey Cup",
-          "source_type": "tournament",
-          "gp": 5,
-          "g": 1,
-          "a": 0,
-          "pts": 1,
-          "pim": 6,
           "game_logs": []
         }
       ]
@@ -77197,44 +77508,6 @@
       ]
     },
     {
-      "name": "GRAYSON DURANT",
-      "team": "Rideau St Lawrence Kings",
-      "team_id": 533211,
-      "jersey": "21",
-      "position": "F",
-      "age": "U14",
-      "tier": "AA",
-      "total_gp": 20,
-      "total_g": 0,
-      "total_a": 7,
-      "total_pts": 7,
-      "total_pim": 22,
-      "sources": [
-        {
-          "source_id": "15454",
-          "source_name": "HEO AA-A",
-          "source_type": "league",
-          "gp": 15,
-          "g": 0,
-          "a": 4,
-          "pts": 4,
-          "pim": 16,
-          "game_logs": []
-        },
-        {
-          "source_id": "16601",
-          "source_name": "Coffey Cup",
-          "source_type": "tournament",
-          "gp": 5,
-          "g": 0,
-          "a": 3,
-          "pts": 3,
-          "pim": 6,
-          "game_logs": []
-        }
-      ]
-    },
-    {
       "name": "RUSSELL MOHNS",
       "team": "Upper Ottawa Valley Aces",
       "team_id": 533182,
@@ -77280,7 +77553,7 @@
       "position": "F",
       "age": "U14",
       "tier": "AA",
-      "total_gp": 26,
+      "total_gp": 27,
       "total_g": 0,
       "total_a": 7,
       "total_pts": 7,
@@ -77290,7 +77563,7 @@
           "source_id": "15454",
           "source_name": "HEO AA-A",
           "source_type": "league",
-          "gp": 16,
+          "gp": 17,
           "g": 0,
           "a": 3,
           "pts": 3,
@@ -77545,77 +77818,6 @@
       ]
     },
     {
-      "name": "FRASER THOMPSON",
-      "team": "Collingwood Jr Blues",
-      "team_id": 534178,
-      "jersey": "48",
-      "position": "F",
-      "age": "U14",
-      "tier": "AA",
-      "total_gp": 25,
-      "total_g": 0,
-      "total_a": 7,
-      "total_pts": 7,
-      "total_pim": 16,
-      "sources": [
-        {
-          "source_id": "15489",
-          "source_name": "YSMHL AA",
-          "source_type": "league",
-          "gp": 14,
-          "g": 0,
-          "a": 6,
-          "pts": 6,
-          "pim": 16,
-          "game_logs": []
-        },
-        {
-          "source_id": "15556",
-          "source_name": "OMHA Ex Rep",
-          "source_type": "league",
-          "gp": 1,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 0,
-          "game_logs": []
-        },
-        {
-          "source_id": "15940",
-          "source_name": "TNT Early Bird",
-          "source_type": "tournament",
-          "gp": 2,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 0,
-          "game_logs": []
-        },
-        {
-          "source_id": "16396",
-          "source_name": "Waterloo Memorial",
-          "source_type": "tournament",
-          "gp": 4,
-          "g": 0,
-          "a": 1,
-          "pts": 1,
-          "pim": 0,
-          "game_logs": []
-        },
-        {
-          "source_id": "16902",
-          "source_name": "Adam Keunen Challenge",
-          "source_type": "tournament",
-          "gp": 4,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 0,
-          "game_logs": []
-        }
-      ]
-    },
-    {
       "name": "PATRICK BLACK",
       "team": "Stouffville Clippers",
       "team_id": 534092,
@@ -77796,77 +77998,6 @@
       ]
     },
     {
-      "name": "ETHAN JIBB",
-      "team": "Collingwood Jr Blues",
-      "team_id": 534178,
-      "jersey": "4",
-      "position": "F",
-      "age": "U14",
-      "tier": "AA",
-      "total_gp": 28,
-      "total_g": 4,
-      "total_a": 3,
-      "total_pts": 7,
-      "total_pim": 2,
-      "sources": [
-        {
-          "source_id": "15489",
-          "source_name": "YSMHL AA",
-          "source_type": "league",
-          "gp": 15,
-          "g": 3,
-          "a": 2,
-          "pts": 5,
-          "pim": 0,
-          "game_logs": []
-        },
-        {
-          "source_id": "15556",
-          "source_name": "OMHA Ex Rep",
-          "source_type": "league",
-          "gp": 1,
-          "g": 0,
-          "a": 1,
-          "pts": 1,
-          "pim": 0,
-          "game_logs": []
-        },
-        {
-          "source_id": "15940",
-          "source_name": "TNT Early Bird",
-          "source_type": "tournament",
-          "gp": 4,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 0,
-          "game_logs": []
-        },
-        {
-          "source_id": "16396",
-          "source_name": "Waterloo Memorial",
-          "source_type": "tournament",
-          "gp": 4,
-          "g": 1,
-          "a": 0,
-          "pts": 1,
-          "pim": 2,
-          "game_logs": []
-        },
-        {
-          "source_id": "16902",
-          "source_name": "Adam Keunen Challenge",
-          "source_type": "tournament",
-          "gp": 4,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 0,
-          "game_logs": []
-        }
-      ]
-    },
-    {
       "name": "BENNETT ROVERE",
       "team": "Upper York Admirals",
       "team_id": 534145,
@@ -77982,77 +78113,6 @@
           "a": 2,
           "pts": 2,
           "pim": 15,
-          "game_logs": []
-        }
-      ]
-    },
-    {
-      "name": "PARKER YASKOVITCH",
-      "team": "Collingwood Jr Blues",
-      "team_id": 534178,
-      "jersey": "17",
-      "position": "F",
-      "age": "U14",
-      "tier": "AA",
-      "total_gp": 25,
-      "total_g": 6,
-      "total_a": 1,
-      "total_pts": 7,
-      "total_pim": 28,
-      "sources": [
-        {
-          "source_id": "15489",
-          "source_name": "YSMHL AA",
-          "source_type": "league",
-          "gp": 12,
-          "g": 3,
-          "a": 1,
-          "pts": 4,
-          "pim": 14,
-          "game_logs": []
-        },
-        {
-          "source_id": "15556",
-          "source_name": "OMHA Ex Rep",
-          "source_type": "league",
-          "gp": 1,
-          "g": 1,
-          "a": 0,
-          "pts": 1,
-          "pim": 2,
-          "game_logs": []
-        },
-        {
-          "source_id": "15940",
-          "source_name": "TNT Early Bird",
-          "source_type": "tournament",
-          "gp": 4,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 2,
-          "game_logs": []
-        },
-        {
-          "source_id": "16396",
-          "source_name": "Waterloo Memorial",
-          "source_type": "tournament",
-          "gp": 4,
-          "g": 2,
-          "a": 0,
-          "pts": 2,
-          "pim": 4,
-          "game_logs": []
-        },
-        {
-          "source_id": "16902",
-          "source_name": "Adam Keunen Challenge",
-          "source_type": "tournament",
-          "gp": 4,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 6,
           "game_logs": []
         }
       ]
@@ -78196,7 +78256,7 @@
       "position": "F",
       "age": "U14",
       "tier": "AA",
-      "total_gp": 25,
+      "total_gp": 26,
       "total_g": 2,
       "total_a": 5,
       "total_pts": 7,
@@ -78206,7 +78266,7 @@
           "source_id": "15489",
           "source_name": "YSMHL AA",
           "source_type": "league",
-          "gp": 17,
+          "gp": 18,
           "g": 1,
           "a": 2,
           "pts": 3,
@@ -80675,6 +80735,55 @@
           "a": 1,
           "pts": 1,
           "pim": 2,
+          "game_logs": []
+        }
+      ]
+    },
+    {
+      "name": "GRADY MATHER",
+      "team": "Niagara Falls Canucks",
+      "team_id": 534795,
+      "jersey": "87",
+      "position": "F",
+      "age": "U11",
+      "tier": "AA",
+      "total_gp": 25,
+      "total_g": 5,
+      "total_a": 2,
+      "total_pts": 7,
+      "total_pim": 4,
+      "sources": [
+        {
+          "source_id": "15497",
+          "source_name": "TCMHL AA",
+          "source_type": "league",
+          "gp": 20,
+          "g": 3,
+          "a": 2,
+          "pts": 5,
+          "pim": 4,
+          "game_logs": []
+        },
+        {
+          "source_id": "15556",
+          "source_name": "OMHA Ex Rep",
+          "source_type": "league",
+          "gp": 1,
+          "g": 2,
+          "a": 0,
+          "pts": 2,
+          "pim": 0,
+          "game_logs": []
+        },
+        {
+          "source_id": "15764",
+          "source_name": "St. Catharines Early Bird AA",
+          "source_type": "tournament",
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 0,
           "game_logs": []
         }
       ]
@@ -84074,21 +84183,21 @@
       "position": "F",
       "age": "U14",
       "tier": "AA",
-      "total_gp": 18,
+      "total_gp": 19,
       "total_g": 2,
       "total_a": 4,
       "total_pts": 6,
-      "total_pim": 18,
+      "total_pim": 20,
       "sources": [
         {
           "source_id": "15454",
           "source_name": "HEO AA-A",
           "source_type": "league",
-          "gp": 12,
+          "gp": 13,
           "g": 2,
           "a": 2,
           "pts": 4,
-          "pim": 18,
+          "pim": 20,
           "game_logs": []
         },
         {
@@ -84161,7 +84270,7 @@
       "position": "F",
       "age": "U14",
       "tier": "AA",
-      "total_gp": 20,
+      "total_gp": 21,
       "total_g": 1,
       "total_a": 5,
       "total_pts": 6,
@@ -84171,7 +84280,7 @@
           "source_id": "15454",
           "source_name": "HEO AA-A",
           "source_type": "league",
-          "gp": 15,
+          "gp": 16,
           "g": 1,
           "a": 3,
           "pts": 4,
@@ -84875,7 +84984,7 @@
       "position": "F",
       "age": "U14",
       "tier": "AA",
-      "total_gp": 24,
+      "total_gp": 25,
       "total_g": 1,
       "total_a": 5,
       "total_pts": 6,
@@ -84885,7 +84994,7 @@
           "source_id": "15489",
           "source_name": "YSMHL AA",
           "source_type": "league",
-          "gp": 16,
+          "gp": 17,
           "g": 1,
           "a": 3,
           "pts": 4,
@@ -86849,6 +86958,55 @@
       ]
     },
     {
+      "name": "BENJAMIN FAUST",
+      "team": "Glancaster Bombers",
+      "team_id": 534746,
+      "jersey": "8",
+      "position": "F",
+      "age": "U14",
+      "tier": "AA",
+      "total_gp": 19,
+      "total_g": 1,
+      "total_a": 5,
+      "total_pts": 6,
+      "total_pim": 4,
+      "sources": [
+        {
+          "source_id": "15497",
+          "source_name": "TCMHL AA",
+          "source_type": "league",
+          "gp": 18,
+          "g": 1,
+          "a": 5,
+          "pts": 6,
+          "pim": 4,
+          "game_logs": []
+        },
+        {
+          "source_id": "15556",
+          "source_name": "OMHA Ex Rep",
+          "source_type": "league",
+          "gp": 0,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 0,
+          "game_logs": []
+        },
+        {
+          "source_id": "15559",
+          "source_name": "Alliance Ex",
+          "source_type": "league",
+          "gp": 1,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 0,
+          "game_logs": []
+        }
+      ]
+    },
+    {
       "name": "JASE FEHRMAN",
       "team": "Glancaster Bombers",
       "team_id": 534746,
@@ -87265,7 +87423,7 @@
       "position": "F",
       "age": "U11",
       "tier": "AA",
-      "total_gp": 28,
+      "total_gp": 29,
       "total_g": 3,
       "total_a": 3,
       "total_pts": 6,
@@ -87275,7 +87433,7 @@
           "source_id": "15497",
           "source_name": "TCMHL AA",
           "source_type": "league",
-          "gp": 18,
+          "gp": 19,
           "g": 3,
           "a": 1,
           "pts": 4,
@@ -87438,6 +87596,66 @@
       ]
     },
     {
+      "name": "ETHAN JUBRAN",
+      "team": "Brampton 45s",
+      "team_id": 534781,
+      "jersey": "10",
+      "position": "F",
+      "age": "U11",
+      "tier": "AA",
+      "total_gp": 27,
+      "total_g": 4,
+      "total_a": 2,
+      "total_pts": 6,
+      "total_pim": 46,
+      "sources": [
+        {
+          "source_id": "15497",
+          "source_name": "TCMHL AA",
+          "source_type": "league",
+          "gp": 17,
+          "g": 2,
+          "a": 2,
+          "pts": 4,
+          "pim": 36,
+          "game_logs": []
+        },
+        {
+          "source_id": "15556",
+          "source_name": "OMHA Ex Rep",
+          "source_type": "league",
+          "gp": 2,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 2,
+          "game_logs": []
+        },
+        {
+          "source_id": "15940",
+          "source_name": "TNT Early Bird",
+          "source_type": "tournament",
+          "gp": 4,
+          "g": 2,
+          "a": 0,
+          "pts": 2,
+          "pim": 0,
+          "game_logs": []
+        },
+        {
+          "source_id": "16075",
+          "source_name": "Kitchener Oktoberfest",
+          "source_type": "tournament",
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 8,
+          "game_logs": []
+        }
+      ]
+    },
+    {
       "name": "TRENT LINDBERG",
       "team": "Niagara Falls Canucks",
       "team_id": 534795,
@@ -87445,7 +87663,7 @@
       "position": "F",
       "age": "U11",
       "tier": "AA",
-      "total_gp": 21,
+      "total_gp": 22,
       "total_g": 3,
       "total_a": 3,
       "total_pts": 6,
@@ -87455,7 +87673,7 @@
           "source_id": "15497",
           "source_name": "TCMHL AA",
           "source_type": "league",
-          "gp": 17,
+          "gp": 18,
           "g": 3,
           "a": 1,
           "pts": 4,
@@ -87481,115 +87699,6 @@
           "g": 0,
           "a": 2,
           "pts": 2,
-          "pim": 0,
-          "game_logs": []
-        }
-      ]
-    },
-    {
-      "name": "NOLAN MARTIN",
-      "team": "Norfolk Knights",
-      "team_id": 537296,
-      "jersey": "16",
-      "position": "F",
-      "age": "U14",
-      "tier": "AA",
-      "total_gp": 24,
-      "total_g": 2,
-      "total_a": 4,
-      "total_pts": 6,
-      "total_pim": 46,
-      "sources": [
-        {
-          "source_id": "15497",
-          "source_name": "TCMHL AA",
-          "source_type": "league",
-          "gp": 17,
-          "g": 2,
-          "a": 2,
-          "pts": 4,
-          "pim": 22,
-          "game_logs": []
-        },
-        {
-          "source_id": "15556",
-          "source_name": "OMHA Ex Rep",
-          "source_type": "league",
-          "gp": 0,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 0,
-          "game_logs": []
-        },
-        {
-          "source_id": "15996",
-          "source_name": "Newmarket AA",
-          "source_type": "tournament",
-          "gp": 4,
-          "g": 0,
-          "a": 1,
-          "pts": 1,
-          "pim": 24,
-          "game_logs": []
-        },
-        {
-          "source_id": "16255",
-          "source_name": "Stratford Regional Silver Stick",
-          "source_type": "tournament",
-          "gp": 3,
-          "g": 0,
-          "a": 1,
-          "pts": 1,
-          "pim": 0,
-          "game_logs": []
-        }
-      ]
-    },
-    {
-      "name": "GRADY MATHER",
-      "team": "Niagara Falls Canucks",
-      "team_id": 534795,
-      "jersey": "87",
-      "position": "F",
-      "age": "U11",
-      "tier": "AA",
-      "total_gp": 24,
-      "total_g": 4,
-      "total_a": 2,
-      "total_pts": 6,
-      "total_pim": 4,
-      "sources": [
-        {
-          "source_id": "15497",
-          "source_name": "TCMHL AA",
-          "source_type": "league",
-          "gp": 19,
-          "g": 2,
-          "a": 2,
-          "pts": 4,
-          "pim": 4,
-          "game_logs": []
-        },
-        {
-          "source_id": "15556",
-          "source_name": "OMHA Ex Rep",
-          "source_type": "league",
-          "gp": 1,
-          "g": 2,
-          "a": 0,
-          "pts": 2,
-          "pim": 0,
-          "game_logs": []
-        },
-        {
-          "source_id": "15764",
-          "source_name": "St. Catharines Early Bird AA",
-          "source_type": "tournament",
-          "gp": 4,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
           "pim": 0,
           "game_logs": []
         }
@@ -92101,6 +92210,44 @@
       ]
     },
     {
+      "name": "TADGH SCISSONS",
+      "team": "Rideau St Lawrence Kings",
+      "team_id": 533211,
+      "jersey": "85",
+      "position": "F",
+      "age": "U14",
+      "tier": "AA",
+      "total_gp": 21,
+      "total_g": 1,
+      "total_a": 4,
+      "total_pts": 5,
+      "total_pim": 8,
+      "sources": [
+        {
+          "source_id": "15454",
+          "source_name": "HEO AA-A",
+          "source_type": "league",
+          "gp": 16,
+          "g": 0,
+          "a": 3,
+          "pts": 3,
+          "pim": 8,
+          "game_logs": []
+        },
+        {
+          "source_id": "16601",
+          "source_name": "Coffey Cup",
+          "source_type": "tournament",
+          "gp": 5,
+          "g": 1,
+          "a": 1,
+          "pts": 2,
+          "pim": 0,
+          "game_logs": []
+        }
+      ]
+    },
+    {
       "name": "WAYLON BOOTH",
       "team": "Upper Ottawa Valley Aces",
       "team_id": 533215,
@@ -92391,7 +92538,7 @@
       "position": "F",
       "age": "U14",
       "tier": "AA",
-      "total_gp": 23,
+      "total_gp": 24,
       "total_g": 2,
       "total_a": 3,
       "total_pts": 5,
@@ -92401,7 +92548,7 @@
           "source_id": "15454",
           "source_name": "HEO AA-A",
           "source_type": "league",
-          "gp": 14,
+          "gp": 15,
           "g": 0,
           "a": 1,
           "pts": 1,
@@ -92702,7 +92849,7 @@
       "position": "F",
       "age": "U14",
       "tier": "AA",
-      "total_gp": 28,
+      "total_gp": 29,
       "total_g": 0,
       "total_a": 5,
       "total_pts": 5,
@@ -92712,7 +92859,7 @@
           "source_id": "15489",
           "source_name": "YSMHL AA",
           "source_type": "league",
-          "gp": 15,
+          "gp": 16,
           "g": 0,
           "a": 4,
           "pts": 4,
@@ -92833,7 +92980,7 @@
       "position": "F",
       "age": "U14",
       "tier": "AA",
-      "total_gp": 24,
+      "total_gp": 25,
       "total_g": 2,
       "total_a": 3,
       "total_pts": 5,
@@ -92843,7 +92990,7 @@
           "source_id": "15489",
           "source_name": "YSMHL AA",
           "source_type": "league",
-          "gp": 13,
+          "gp": 14,
           "g": 2,
           "a": 2,
           "pts": 4,
@@ -92963,6 +93110,77 @@
           "a": 1,
           "pts": 1,
           "pim": 0,
+          "game_logs": []
+        }
+      ]
+    },
+    {
+      "name": "ETHAN HEWITT",
+      "team": "Collingwood Jr Blues",
+      "team_id": 534178,
+      "jersey": "16",
+      "position": "F",
+      "age": "U14",
+      "tier": "AA",
+      "total_gp": 14,
+      "total_g": 2,
+      "total_a": 3,
+      "total_pts": 5,
+      "total_pim": 36,
+      "sources": [
+        {
+          "source_id": "15489",
+          "source_name": "YSMHL AA",
+          "source_type": "league",
+          "gp": 6,
+          "g": 2,
+          "a": 2,
+          "pts": 4,
+          "pim": 12,
+          "game_logs": []
+        },
+        {
+          "source_id": "15556",
+          "source_name": "OMHA Ex Rep",
+          "source_type": "league",
+          "gp": 0,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 0,
+          "game_logs": []
+        },
+        {
+          "source_id": "15940",
+          "source_name": "TNT Early Bird",
+          "source_type": "tournament",
+          "gp": 0,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 0,
+          "game_logs": []
+        },
+        {
+          "source_id": "16396",
+          "source_name": "Waterloo Memorial",
+          "source_type": "tournament",
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 0,
+          "game_logs": []
+        },
+        {
+          "source_id": "16902",
+          "source_name": "Adam Keunen Challenge",
+          "source_type": "tournament",
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts": 1,
+          "pim": 24,
           "game_logs": []
         }
       ]
@@ -94944,7 +95162,7 @@
       "position": "F",
       "age": "U11",
       "tier": "AA",
-      "total_gp": 23,
+      "total_gp": 24,
       "total_g": 3,
       "total_a": 2,
       "total_pts": 5,
@@ -94954,7 +95172,7 @@
           "source_id": "15497",
           "source_name": "TCMHL AA",
           "source_type": "league",
-          "gp": 19,
+          "gp": 20,
           "g": 3,
           "a": 2,
           "pts": 5,
@@ -95106,55 +95324,6 @@
       ]
     },
     {
-      "name": "BENJAMIN FAUST",
-      "team": "Glancaster Bombers",
-      "team_id": 534746,
-      "jersey": "8",
-      "position": "F",
-      "age": "U14",
-      "tier": "AA",
-      "total_gp": 18,
-      "total_g": 0,
-      "total_a": 5,
-      "total_pts": 5,
-      "total_pim": 4,
-      "sources": [
-        {
-          "source_id": "15497",
-          "source_name": "TCMHL AA",
-          "source_type": "league",
-          "gp": 17,
-          "g": 0,
-          "a": 5,
-          "pts": 5,
-          "pim": 4,
-          "game_logs": []
-        },
-        {
-          "source_id": "15556",
-          "source_name": "OMHA Ex Rep",
-          "source_type": "league",
-          "gp": 0,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 0,
-          "game_logs": []
-        },
-        {
-          "source_id": "15559",
-          "source_name": "Alliance Ex",
-          "source_type": "league",
-          "gp": 1,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 0,
-          "game_logs": []
-        }
-      ]
-    },
-    {
       "name": "NATHAN LAU",
       "team": "Oakville Rangers",
       "team_id": 534726,
@@ -95226,10 +95395,59 @@
       ]
     },
     {
+      "name": "BRAYDEN LOPRESTI",
+      "team": "Glancaster Bombers",
+      "team_id": 534746,
+      "jersey": "16",
+      "position": "F",
+      "age": "U14",
+      "tier": "AA",
+      "total_gp": 17,
+      "total_g": 3,
+      "total_a": 2,
+      "total_pts": 5,
+      "total_pim": 16,
+      "sources": [
+        {
+          "source_id": "15497",
+          "source_name": "TCMHL AA",
+          "source_type": "league",
+          "gp": 16,
+          "g": 3,
+          "a": 2,
+          "pts": 5,
+          "pim": 16,
+          "game_logs": []
+        },
+        {
+          "source_id": "15556",
+          "source_name": "OMHA Ex Rep",
+          "source_type": "league",
+          "gp": 0,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 0,
+          "game_logs": []
+        },
+        {
+          "source_id": "15559",
+          "source_name": "Alliance Ex",
+          "source_type": "league",
+          "gp": 1,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 0,
+          "game_logs": []
+        }
+      ]
+    },
+    {
       "name": "ROMAN QUESADA",
       "team": "Flamborough Sabres",
       "team_id": 534725,
-      "jersey": "98",
+      "jersey": "93",
       "position": "F",
       "age": "U11",
       "tier": "AA",
@@ -95943,21 +96161,21 @@
       "position": "F",
       "age": "U11",
       "tier": "AA",
-      "total_gp": 28,
+      "total_gp": 29,
       "total_g": 2,
       "total_a": 3,
       "total_pts": 5,
-      "total_pim": 12,
+      "total_pim": 14,
       "sources": [
         {
           "source_id": "15497",
           "source_name": "TCMHL AA",
           "source_type": "league",
-          "gp": 18,
+          "gp": 19,
           "g": 2,
           "a": 2,
           "pts": 4,
-          "pim": 10,
+          "pim": 12,
           "game_logs": []
         },
         {
@@ -96074,7 +96292,7 @@
       "position": "F",
       "age": "U11",
       "tier": "AA",
-      "total_gp": 25,
+      "total_gp": 26,
       "total_g": 4,
       "total_a": 1,
       "total_pts": 5,
@@ -96084,7 +96302,7 @@
           "source_id": "15497",
           "source_name": "TCMHL AA",
           "source_type": "league",
-          "gp": 15,
+          "gp": 16,
           "g": 3,
           "a": 1,
           "pts": 4,
@@ -96194,7 +96412,7 @@
       "position": "F",
       "age": "U11",
       "tier": "AA",
-      "total_gp": 22,
+      "total_gp": 23,
       "total_g": 4,
       "total_a": 1,
       "total_pts": 5,
@@ -96204,7 +96422,7 @@
           "source_id": "15497",
           "source_name": "TCMHL AA",
           "source_type": "league",
-          "gp": 17,
+          "gp": 18,
           "g": 3,
           "a": 1,
           "pts": 4,
@@ -96243,7 +96461,7 @@
       "position": "F",
       "age": "U14",
       "tier": "AA",
-      "total_gp": 18,
+      "total_gp": 19,
       "total_g": 1,
       "total_a": 4,
       "total_pts": 5,
@@ -96253,7 +96471,7 @@
           "source_id": "15497",
           "source_name": "TCMHL AA",
           "source_type": "league",
-          "gp": 17,
+          "gp": 18,
           "g": 0,
           "a": 4,
           "pts": 4,
@@ -96456,7 +96674,7 @@
       "position": "F",
       "age": "U14",
       "tier": "AA",
-      "total_gp": 25,
+      "total_gp": 26,
       "total_g": 2,
       "total_a": 3,
       "total_pts": 5,
@@ -96466,7 +96684,7 @@
           "source_id": "15497",
           "source_name": "TCMHL AA",
           "source_type": "league",
-          "gp": 18,
+          "gp": 19,
           "g": 2,
           "a": 1,
           "pts": 3,
@@ -96553,66 +96771,6 @@
           "a": 0,
           "pts": 2,
           "pim": 2,
-          "game_logs": []
-        }
-      ]
-    },
-    {
-      "name": "ETHAN JUBRAN",
-      "team": "Brampton 45s",
-      "team_id": 534781,
-      "jersey": "10",
-      "position": "F",
-      "age": "U11",
-      "tier": "AA",
-      "total_gp": 26,
-      "total_g": 3,
-      "total_a": 2,
-      "total_pts": 5,
-      "total_pim": 44,
-      "sources": [
-        {
-          "source_id": "15497",
-          "source_name": "TCMHL AA",
-          "source_type": "league",
-          "gp": 16,
-          "g": 1,
-          "a": 2,
-          "pts": 3,
-          "pim": 34,
-          "game_logs": []
-        },
-        {
-          "source_id": "15556",
-          "source_name": "OMHA Ex Rep",
-          "source_type": "league",
-          "gp": 2,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 2,
-          "game_logs": []
-        },
-        {
-          "source_id": "15940",
-          "source_name": "TNT Early Bird",
-          "source_type": "tournament",
-          "gp": 4,
-          "g": 2,
-          "a": 0,
-          "pts": 2,
-          "pim": 0,
-          "game_logs": []
-        },
-        {
-          "source_id": "16075",
-          "source_name": "Kitchener Oktoberfest",
-          "source_type": "tournament",
-          "gp": 4,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 8,
           "game_logs": []
         }
       ]
@@ -98420,7 +98578,7 @@
       "position": "F",
       "age": "U11",
       "tier": "AA",
-      "total_gp": 26,
+      "total_gp": 27,
       "total_g": 0,
       "total_a": 5,
       "total_pts": 5,
@@ -98430,7 +98588,7 @@
           "source_id": "15497",
           "source_name": "TCMHL AA",
           "source_type": "league",
-          "gp": 16,
+          "gp": 17,
           "g": 0,
           "a": 2,
           "pts": 2,
@@ -99164,7 +99322,7 @@
       "position": "F",
       "age": "U11",
       "tier": "AA",
-      "total_gp": 25,
+      "total_gp": 26,
       "total_g": 0,
       "total_a": 5,
       "total_pts": 5,
@@ -99174,7 +99332,7 @@
           "source_id": "15497",
           "source_name": "TCMHL AA",
           "source_type": "league",
-          "gp": 15,
+          "gp": 16,
           "g": 0,
           "a": 1,
           "pts": 1,
@@ -104195,44 +104353,6 @@
       ]
     },
     {
-      "name": "TADGH SCISSONS",
-      "team": "Rideau St Lawrence Kings",
-      "team_id": 533211,
-      "jersey": "85",
-      "position": "F",
-      "age": "U14",
-      "tier": "AA",
-      "total_gp": 20,
-      "total_g": 1,
-      "total_a": 3,
-      "total_pts": 4,
-      "total_pim": 8,
-      "sources": [
-        {
-          "source_id": "15454",
-          "source_name": "HEO AA-A",
-          "source_type": "league",
-          "gp": 15,
-          "g": 0,
-          "a": 2,
-          "pts": 2,
-          "pim": 8,
-          "game_logs": []
-        },
-        {
-          "source_id": "16601",
-          "source_name": "Coffey Cup",
-          "source_type": "tournament",
-          "gp": 5,
-          "g": 1,
-          "a": 1,
-          "pts": 2,
-          "pim": 0,
-          "game_logs": []
-        }
-      ]
-    },
-    {
       "name": "BRAYDEN HOOK",
       "team": "Stouffville Clippers",
       "team_id": 534092,
@@ -104496,21 +104616,21 @@
       "position": "F",
       "age": "U14",
       "tier": "AA",
-      "total_gp": 10,
+      "total_gp": 11,
       "total_g": 0,
       "total_a": 4,
       "total_pts": 4,
-      "total_pim": 2,
+      "total_pim": 17,
       "sources": [
         {
           "source_id": "15489",
           "source_name": "YSMHL AA",
           "source_type": "league",
-          "gp": 9,
+          "gp": 10,
           "g": 0,
           "a": 4,
           "pts": 4,
-          "pim": 2,
+          "pim": 17,
           "game_logs": []
         },
         {
@@ -104800,77 +104920,6 @@
           "a": 0,
           "pts": 0,
           "pim": 4,
-          "game_logs": []
-        }
-      ]
-    },
-    {
-      "name": "ETHAN HEWITT",
-      "team": "Collingwood Jr Blues",
-      "team_id": 534178,
-      "jersey": "16",
-      "position": "F",
-      "age": "U14",
-      "tier": "AA",
-      "total_gp": 13,
-      "total_g": 2,
-      "total_a": 2,
-      "total_pts": 4,
-      "total_pim": 32,
-      "sources": [
-        {
-          "source_id": "15489",
-          "source_name": "YSMHL AA",
-          "source_type": "league",
-          "gp": 5,
-          "g": 2,
-          "a": 1,
-          "pts": 3,
-          "pim": 8,
-          "game_logs": []
-        },
-        {
-          "source_id": "15556",
-          "source_name": "OMHA Ex Rep",
-          "source_type": "league",
-          "gp": 0,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 0,
-          "game_logs": []
-        },
-        {
-          "source_id": "15940",
-          "source_name": "TNT Early Bird",
-          "source_type": "tournament",
-          "gp": 0,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 0,
-          "game_logs": []
-        },
-        {
-          "source_id": "16396",
-          "source_name": "Waterloo Memorial",
-          "source_type": "tournament",
-          "gp": 4,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 0,
-          "game_logs": []
-        },
-        {
-          "source_id": "16902",
-          "source_name": "Adam Keunen Challenge",
-          "source_type": "tournament",
-          "gp": 4,
-          "g": 0,
-          "a": 1,
-          "pts": 1,
-          "pim": 24,
           "game_logs": []
         }
       ]
@@ -105369,21 +105418,21 @@
       "position": "F",
       "age": "U14",
       "tier": "AA",
-      "total_gp": 21,
+      "total_gp": 22,
       "total_g": 0,
       "total_a": 4,
       "total_pts": 4,
-      "total_pim": 24,
+      "total_pim": 26,
       "sources": [
         {
           "source_id": "15489",
           "source_name": "YSMHL AA",
           "source_type": "league",
-          "gp": 14,
+          "gp": 15,
           "g": 0,
           "a": 2,
           "pts": 2,
-          "pim": 14,
+          "pim": 16,
           "game_logs": []
         },
         {
@@ -107398,7 +107447,7 @@
       "position": "F",
       "age": "U14",
       "tier": "AA",
-      "total_gp": 18,
+      "total_gp": 19,
       "total_g": 2,
       "total_a": 2,
       "total_pts": 4,
@@ -107408,7 +107457,7 @@
           "source_id": "15497",
           "source_name": "TCMHL AA",
           "source_type": "league",
-          "gp": 17,
+          "gp": 18,
           "g": 2,
           "a": 2,
           "pts": 4,
@@ -107447,7 +107496,7 @@
       "position": "F",
       "age": "U14",
       "tier": "AA",
-      "total_gp": 18,
+      "total_gp": 19,
       "total_g": 0,
       "total_a": 4,
       "total_pts": 4,
@@ -107457,7 +107506,7 @@
           "source_id": "15497",
           "source_name": "TCMHL AA",
           "source_type": "league",
-          "gp": 17,
+          "gp": 18,
           "g": 0,
           "a": 4,
           "pts": 4,
@@ -107538,55 +107587,6 @@
       ]
     },
     {
-      "name": "BRAYDEN LOPRESTI",
-      "team": "Glancaster Bombers",
-      "team_id": 534746,
-      "jersey": "16",
-      "position": "F",
-      "age": "U14",
-      "tier": "AA",
-      "total_gp": 16,
-      "total_g": 3,
-      "total_a": 1,
-      "total_pts": 4,
-      "total_pim": 14,
-      "sources": [
-        {
-          "source_id": "15497",
-          "source_name": "TCMHL AA",
-          "source_type": "league",
-          "gp": 15,
-          "g": 3,
-          "a": 1,
-          "pts": 4,
-          "pim": 14,
-          "game_logs": []
-        },
-        {
-          "source_id": "15556",
-          "source_name": "OMHA Ex Rep",
-          "source_type": "league",
-          "gp": 0,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 0,
-          "game_logs": []
-        },
-        {
-          "source_id": "15559",
-          "source_name": "Alliance Ex",
-          "source_type": "league",
-          "gp": 1,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 0,
-          "game_logs": []
-        }
-      ]
-    },
-    {
       "name": "GAVIN MEDEIROS",
       "team": "Glancaster Bombers",
       "team_id": 534746,
@@ -107594,21 +107594,21 @@
       "position": "F",
       "age": "U14",
       "tier": "AA",
-      "total_gp": 18,
+      "total_gp": 19,
       "total_g": 1,
       "total_a": 3,
       "total_pts": 4,
-      "total_pim": 22,
+      "total_pim": 24,
       "sources": [
         {
           "source_id": "15497",
           "source_name": "TCMHL AA",
           "source_type": "league",
-          "gp": 17,
+          "gp": 18,
           "g": 1,
           "a": 3,
           "pts": 4,
-          "pim": 22,
+          "pim": 24,
           "game_logs": []
         },
         {
@@ -107702,6 +107702,66 @@
           "a": 0,
           "pts": 0,
           "pim": 0,
+          "game_logs": []
+        }
+      ]
+    },
+    {
+      "name": "HAYDEN STEWART",
+      "team": "Norfolk Knights",
+      "team_id": 537296,
+      "jersey": "4",
+      "position": "F",
+      "age": "U14",
+      "tier": "AA",
+      "total_gp": 14,
+      "total_g": 0,
+      "total_a": 4,
+      "total_pts": 4,
+      "total_pim": 75,
+      "sources": [
+        {
+          "source_id": "15497",
+          "source_name": "TCMHL AA",
+          "source_type": "league",
+          "gp": 10,
+          "g": 0,
+          "a": 4,
+          "pts": 4,
+          "pim": 42,
+          "game_logs": []
+        },
+        {
+          "source_id": "15556",
+          "source_name": "OMHA Ex Rep",
+          "source_type": "league",
+          "gp": 0,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 0,
+          "game_logs": []
+        },
+        {
+          "source_id": "15996",
+          "source_name": "Newmarket AA",
+          "source_type": "tournament",
+          "gp": 1,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 27,
+          "game_logs": []
+        },
+        {
+          "source_id": "16255",
+          "source_name": "Stratford Regional Silver Stick",
+          "source_type": "tournament",
+          "gp": 3,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 6,
           "game_logs": []
         }
       ]
@@ -108156,7 +108216,7 @@
       "position": "F",
       "age": "U14",
       "tier": "AA",
-      "total_gp": 25,
+      "total_gp": 26,
       "total_g": 3,
       "total_a": 1,
       "total_pts": 4,
@@ -108166,7 +108226,7 @@
           "source_id": "15497",
           "source_name": "TCMHL AA",
           "source_type": "league",
-          "gp": 18,
+          "gp": 19,
           "g": 2,
           "a": 0,
           "pts": 2,
@@ -114165,7 +114225,7 @@
       "position": "F",
       "age": "U14",
       "tier": "AA",
-      "total_gp": 21,
+      "total_gp": 22,
       "total_g": 0,
       "total_a": 3,
       "total_pts": 3,
@@ -114175,7 +114235,7 @@
           "source_id": "15454",
           "source_name": "HEO AA-A",
           "source_type": "league",
-          "gp": 16,
+          "gp": 17,
           "g": 0,
           "a": 3,
           "pts": 3,
@@ -114745,7 +114805,7 @@
       "position": "F",
       "age": "U14",
       "tier": "AA",
-      "total_gp": 20,
+      "total_gp": 21,
       "total_g": 1,
       "total_a": 2,
       "total_pts": 3,
@@ -114755,7 +114815,7 @@
           "source_id": "15454",
           "source_name": "HEO AA-A",
           "source_type": "league",
-          "gp": 15,
+          "gp": 16,
           "g": 0,
           "a": 1,
           "pts": 1,
@@ -114832,7 +114892,7 @@
       "position": "F",
       "age": "U14",
       "tier": "AA",
-      "total_gp": 28,
+      "total_gp": 29,
       "total_g": 1,
       "total_a": 2,
       "total_pts": 3,
@@ -114842,7 +114902,7 @@
           "source_id": "15489",
           "source_name": "YSMHL AA",
           "source_type": "league",
-          "gp": 15,
+          "gp": 16,
           "g": 1,
           "a": 2,
           "pts": 3,
@@ -115901,7 +115961,7 @@
       "position": "F",
       "age": "U14",
       "tier": "AA",
-      "total_gp": 27,
+      "total_gp": 28,
       "total_g": 1,
       "total_a": 2,
       "total_pts": 3,
@@ -115911,7 +115971,7 @@
           "source_id": "15489",
           "source_name": "YSMHL AA",
           "source_type": "league",
-          "gp": 14,
+          "gp": 15,
           "g": 1,
           "a": 1,
           "pts": 2,
@@ -117648,66 +117708,6 @@
       ]
     },
     {
-      "name": "HAYDEN STEWART",
-      "team": "Norfolk Knights",
-      "team_id": 537296,
-      "jersey": "4",
-      "position": "F",
-      "age": "U14",
-      "tier": "AA",
-      "total_gp": 13,
-      "total_g": 0,
-      "total_a": 3,
-      "total_pts": 3,
-      "total_pim": 73,
-      "sources": [
-        {
-          "source_id": "15497",
-          "source_name": "TCMHL AA",
-          "source_type": "league",
-          "gp": 9,
-          "g": 0,
-          "a": 3,
-          "pts": 3,
-          "pim": 40,
-          "game_logs": []
-        },
-        {
-          "source_id": "15556",
-          "source_name": "OMHA Ex Rep",
-          "source_type": "league",
-          "gp": 0,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 0,
-          "game_logs": []
-        },
-        {
-          "source_id": "15996",
-          "source_name": "Newmarket AA",
-          "source_type": "tournament",
-          "gp": 1,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 27,
-          "game_logs": []
-        },
-        {
-          "source_id": "16255",
-          "source_name": "Stratford Regional Silver Stick",
-          "source_type": "tournament",
-          "gp": 3,
-          "g": 0,
-          "a": 0,
-          "pts": 0,
-          "pim": 6,
-          "game_logs": []
-        }
-      ]
-    },
-    {
       "name": "MALCOLM TERRY",
       "team": "Hamilton Steel",
       "team_id": 534787,
@@ -117797,21 +117797,21 @@
       "position": "F",
       "age": "U14",
       "tier": "AA",
-      "total_gp": 26,
+      "total_gp": 27,
       "total_g": 0,
       "total_a": 3,
       "total_pts": 3,
-      "total_pim": 32,
+      "total_pim": 34,
       "sources": [
         {
           "source_id": "15497",
           "source_name": "TCMHL AA",
           "source_type": "league",
-          "gp": 19,
+          "gp": 20,
           "g": 0,
           "a": 2,
           "pts": 2,
-          "pim": 28,
+          "pim": 30,
           "game_logs": []
         },
         {
@@ -118261,7 +118261,7 @@
       "position": "F",
       "age": "U11",
       "tier": "AA",
-      "total_gp": 28,
+      "total_gp": 29,
       "total_g": 1,
       "total_a": 2,
       "total_pts": 3,
@@ -118271,7 +118271,7 @@
           "source_id": "15497",
           "source_name": "TCMHL AA",
           "source_type": "league",
-          "gp": 18,
+          "gp": 19,
           "g": 0,
           "a": 2,
           "pts": 2,
@@ -118381,7 +118381,7 @@
       "position": "F",
       "age": "U11",
       "tier": "AA",
-      "total_gp": 22,
+      "total_gp": 23,
       "total_g": 0,
       "total_a": 3,
       "total_pts": 3,
@@ -118391,7 +118391,7 @@
           "source_id": "15497",
           "source_name": "TCMHL AA",
           "source_type": "league",
-          "gp": 17,
+          "gp": 18,
           "g": 0,
           "a": 2,
           "pts": 2,
@@ -119069,7 +119069,7 @@
       "position": "F",
       "age": "U11",
       "tier": "AA",
-      "total_gp": 28,
+      "total_gp": 29,
       "total_g": 0,
       "total_a": 3,
       "total_pts": 3,
@@ -119079,7 +119079,7 @@
           "source_id": "15497",
           "source_name": "TCMHL AA",
           "source_type": "league",
-          "gp": 18,
+          "gp": 19,
           "g": 0,
           "a": 1,
           "pts": 1,
@@ -119200,7 +119200,7 @@
       "position": "F",
       "age": "U11",
       "tier": "AA",
-      "total_gp": 24,
+      "total_gp": 25,
       "total_g": 0,
       "total_a": 3,
       "total_pts": 3,
@@ -119210,7 +119210,7 @@
           "source_id": "15497",
           "source_name": "TCMHL AA",
           "source_type": "league",
-          "gp": 19,
+          "gp": 20,
           "g": 0,
           "a": 0,
           "pts": 0,
@@ -119249,7 +119249,7 @@
       "position": "F",
       "age": "U11",
       "tier": "AA",
-      "total_gp": 27,
+      "total_gp": 28,
       "total_g": 0,
       "total_a": 3,
       "total_pts": 3,
@@ -119259,7 +119259,7 @@
           "source_id": "15497",
           "source_name": "TCMHL AA",
           "source_type": "league",
-          "gp": 17,
+          "gp": 18,
           "g": 0,
           "a": 0,
           "pts": 0,
@@ -127863,7 +127863,7 @@
       "position": "F",
       "age": "U14",
       "tier": "AA",
-      "total_gp": 18,
+      "total_gp": 19,
       "total_g": 1,
       "total_a": 1,
       "total_pts": 2,
@@ -127873,7 +127873,7 @@
           "source_id": "15497",
           "source_name": "TCMHL AA",
           "source_type": "league",
-          "gp": 17,
+          "gp": 18,
           "g": 1,
           "a": 1,
           "pts": 2,
@@ -128054,7 +128054,7 @@
       "position": "F",
       "age": "U11",
       "tier": "AA",
-      "total_gp": 24,
+      "total_gp": 25,
       "total_g": 1,
       "total_a": 1,
       "total_pts": 2,
@@ -128064,7 +128064,7 @@
           "source_id": "15497",
           "source_name": "TCMHL AA",
           "source_type": "league",
-          "gp": 19,
+          "gp": 20,
           "g": 1,
           "a": 1,
           "pts": 2,
@@ -128869,7 +128869,7 @@
       "position": "F",
       "age": "U11",
       "tier": "AA",
-      "total_gp": 20,
+      "total_gp": 21,
       "total_g": 2,
       "total_a": 0,
       "total_pts": 2,
@@ -128879,7 +128879,7 @@
           "source_id": "15497",
           "source_name": "TCMHL AA",
           "source_type": "league",
-          "gp": 15,
+          "gp": 16,
           "g": 1,
           "a": 0,
           "pts": 1,
@@ -137655,7 +137655,7 @@
       "position": "F",
       "age": "U14",
       "tier": "AA",
-      "total_gp": 26,
+      "total_gp": 27,
       "total_g": 0,
       "total_a": 1,
       "total_pts": 1,
@@ -137665,7 +137665,7 @@
           "source_id": "15454",
           "source_name": "HEO AA-A",
           "source_type": "league",
-          "gp": 16,
+          "gp": 17,
           "g": 0,
           "a": 0,
           "pts": 0,
@@ -139722,21 +139722,21 @@
       "position": "F",
       "age": "U14",
       "tier": "AA",
-      "total_gp": 2,
+      "total_gp": 3,
       "total_g": 0,
       "total_a": 1,
       "total_pts": 1,
-      "total_pim": 4,
+      "total_pim": 6,
       "sources": [
         {
           "source_id": "15497",
           "source_name": "TCMHL AA",
           "source_type": "league",
-          "gp": 2,
+          "gp": 3,
           "g": 0,
           "a": 1,
           "pts": 1,
-          "pim": 4,
+          "pim": 6,
           "game_logs": []
         },
         {
@@ -139964,21 +139964,21 @@
       "position": "F",
       "age": "U11",
       "tier": "AA",
-      "total_gp": 27,
+      "total_gp": 28,
       "total_g": 0,
       "total_a": 1,
       "total_pts": 1,
-      "total_pim": 43,
+      "total_pim": 55,
       "sources": [
         {
           "source_id": "15497",
           "source_name": "TCMHL AA",
           "source_type": "league",
-          "gp": 17,
+          "gp": 18,
           "g": 0,
           "a": 1,
           "pts": 1,
-          "pim": 33,
+          "pim": 45,
           "game_logs": []
         },
         {
@@ -152699,7 +152699,7 @@
       "name": "ISAAC BRAND",
       "team": "Ottawa Valley Silver Seven",
       "team_id": 533214,
-      "jersey": "20",
+      "jersey": "",
       "position": "F",
       "age": "U14",
       "tier": "AA",
@@ -152763,6 +152763,66 @@
           "source_name": "HEO AA-A",
           "source_type": "league",
           "gp": 1,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 0,
+          "game_logs": []
+        }
+      ]
+    },
+    {
+      "name": "LUKE BULLIED",
+      "team": "Ottawa Valley Silver Seven",
+      "team_id": 533214,
+      "jersey": "0",
+      "position": "F",
+      "age": "U14",
+      "tier": "AA",
+      "total_gp": 1,
+      "total_g": 0,
+      "total_a": 0,
+      "total_pts": 0,
+      "total_pim": 0,
+      "sources": [
+        {
+          "source_id": "15454",
+          "source_name": "HEO AA-A",
+          "source_type": "league",
+          "gp": 1,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 0,
+          "game_logs": []
+        },
+        {
+          "source_id": "15454",
+          "source_name": "HEO AA-A",
+          "source_type": "league",
+          "gp": 0,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 0,
+          "game_logs": []
+        },
+        {
+          "source_id": "15746",
+          "source_name": "Mary Parkinson AA",
+          "source_type": "tournament",
+          "gp": 0,
+          "g": 0,
+          "a": 0,
+          "pts": 0,
+          "pim": 0,
+          "game_logs": []
+        },
+        {
+          "source_id": "16461",
+          "source_name": "Northumberland Silver Stick",
+          "source_type": "tournament",
+          "gp": 0,
           "g": 0,
           "a": 0,
           "pts": 0,
@@ -155347,7 +155407,7 @@
       "position": "F",
       "age": "U14",
       "tier": "AA",
-      "total_gp": 27,
+      "total_gp": 28,
       "total_g": 0,
       "total_a": 0,
       "total_pts": 0,
@@ -155357,7 +155417,7 @@
           "source_id": "15489",
           "source_name": "YSMHL AA",
           "source_type": "league",
-          "gp": 14,
+          "gp": 15,
           "g": 0,
           "a": 0,
           "pts": 0,
@@ -159082,7 +159142,7 @@
       "name": "ZACHARY SHEPHERD",
       "team": "Flamborough Sabres",
       "team_id": 534725,
-      "jersey": "44",
+      "jersey": "",
       "position": "F",
       "age": "U11",
       "tier": "AA",
@@ -159551,7 +159611,7 @@
       "name": "JACK COWAN",
       "team": "Flamborough Sabres",
       "team_id": 534725,
-      "jersey": "",
+      "jersey": "7",
       "position": "F",
       "age": "U11",
       "tier": "AA",
@@ -159671,7 +159731,7 @@
       "name": "JACK WILLIAMS",
       "team": "Milton Winterhawks",
       "team_id": 534709,
-      "jersey": "",
+      "jersey": "8",
       "position": "F",
       "age": "U14",
       "tier": "AA",
@@ -161424,7 +161484,7 @@
       "position": "F",
       "age": "U11",
       "tier": "AA",
-      "total_gp": 24,
+      "total_gp": 25,
       "total_g": 0,
       "total_a": 0,
       "total_pts": 0,
@@ -161434,7 +161494,7 @@
           "source_id": "15497",
           "source_name": "TCMHL AA",
           "source_type": "league",
-          "gp": 19,
+          "gp": 20,
           "g": 0,
           "a": 0,
           "pts": 0,
@@ -162472,7 +162532,7 @@
       "position": "F",
       "age": "U14",
       "tier": "AA",
-      "total_gp": 4,
+      "total_gp": 5,
       "total_g": 0,
       "total_a": 0,
       "total_pts": 0,
@@ -162493,7 +162553,7 @@
           "source_id": "15497",
           "source_name": "TCMHL AA",
           "source_type": "league",
-          "gp": 3,
+          "gp": 4,
           "g": 0,
           "a": 0,
           "pts": 0,
@@ -164651,25 +164711,25 @@
       "name": "YUSUF SHEIKH",
       "team": "Brampton 45s",
       "team_id": 534781,
-      "jersey": "",
+      "jersey": "28",
       "position": "F",
       "age": "U11",
       "tier": "AA",
-      "total_gp": 0,
+      "total_gp": 1,
       "total_g": 0,
       "total_a": 0,
       "total_pts": 0,
-      "total_pim": 0,
+      "total_pim": 2,
       "sources": [
         {
           "source_id": "15497",
           "source_name": "TCMHL AA",
           "source_type": "league",
-          "gp": 0,
+          "gp": 1,
           "g": 0,
           "a": 0,
           "pts": 0,
-          "pim": 0,
+          "pim": 2,
           "game_logs": []
         },
         {
@@ -164771,25 +164831,25 @@
       "name": "MASON SIAPNO",
       "team": "Brampton 45s",
       "team_id": 534781,
-      "jersey": "",
+      "jersey": "39",
       "position": "F",
       "age": "U11",
       "tier": "AA",
-      "total_gp": 0,
+      "total_gp": 1,
       "total_g": 0,
       "total_a": 0,
       "total_pts": 0,
-      "total_pim": 0,
+      "total_pim": 2,
       "sources": [
         {
           "source_id": "15497",
           "source_name": "TCMHL AA",
           "source_type": "league",
-          "gp": 0,
+          "gp": 1,
           "g": 0,
           "a": 0,
           "pts": 0,
-          "pim": 0,
+          "pim": 2,
           "game_logs": []
         },
         {
@@ -164917,7 +164977,7 @@
       "position": "F",
       "age": "U14",
       "tier": "AA",
-      "total_gp": 18,
+      "total_gp": 19,
       "total_g": 0,
       "total_a": 0,
       "total_pts": 0,
@@ -164927,7 +164987,7 @@
           "source_id": "15497",
           "source_name": "TCMHL AA",
           "source_type": "league",
-          "gp": 17,
+          "gp": 18,
           "g": 0,
           "a": 0,
           "pts": 0,
@@ -172001,7 +172061,7 @@
       "name": "ZACHARY YOUNG",
       "team": "Oakville Rangers",
       "team_id": 558349,
-      "jersey": "27",
+      "jersey": "87",
       "position": "F",
       "age": "U14",
       "tier": "AA",
@@ -176777,7 +176837,7 @@
       "name": "RIVER SAUVE",
       "team": "North Bay Trappers",
       "team_id": 570250,
-      "jersey": "11",
+      "jersey": "",
       "position": "F",
       "age": "U14",
       "tier": "AA",
@@ -177334,7 +177394,7 @@
       "name": "MERRICK MCMILLAN",
       "team": "North Bay Trappers",
       "team_id": 570250,
-      "jersey": "",
+      "jersey": "88",
       "position": "F",
       "age": "U14",
       "tier": "AA",
@@ -180362,7 +180422,7 @@
       "name": "HUNTER O'HOSKI",
       "team": "Belleville Jr Bulls",
       "team_id": 595588,
-      "jersey": "89",
+      "jersey": "",
       "position": "F",
       "age": "U14",
       "tier": "AA",
@@ -180389,7 +180449,7 @@
       "name": "JACK CLEAVE",
       "team": "Belleville Jr Bulls",
       "team_id": 595588,
-      "jersey": "",
+      "jersey": "88",
       "position": "F",
       "age": "U14",
       "tier": "AA",
@@ -182093,67 +182153,6 @@
           "min": 0,
           "gaa": 0.0,
           "so": 1,
-          "w": 0,
-          "l": 0,
-          "t": 0,
-          "game_logs": []
-        }
-      ]
-    },
-    {
-      "name": "COLE JOHNSON",
-      "team": "London Jr Knights (White)",
-      "team_id": 532693,
-      "jersey": "32",
-      "position": "G",
-      "age": "U11",
-      "tier": "AA",
-      "total_gp": 0,
-      "total_ga": 0,
-      "total_min": 0,
-      "total_gaa": 0.0,
-      "total_so": 0,
-      "total_w": 0,
-      "total_l": 0,
-      "total_t": 0,
-      "sources": [
-        {
-          "source_id": "15448",
-          "source_name": "Alliance AA-A",
-          "source_type": "league",
-          "gp": 0,
-          "ga": 0,
-          "min": 0,
-          "gaa": 0.0,
-          "so": 0,
-          "w": 0,
-          "l": 0,
-          "t": 0,
-          "game_logs": []
-        },
-        {
-          "source_id": "15556",
-          "source_name": "OMHA Ex Rep",
-          "source_type": "league",
-          "gp": 0,
-          "ga": 0,
-          "min": 0,
-          "gaa": 0.0,
-          "so": 0,
-          "w": 0,
-          "l": 0,
-          "t": 0,
-          "game_logs": []
-        },
-        {
-          "source_id": "15559",
-          "source_name": "Alliance Ex",
-          "source_type": "league",
-          "gp": 0,
-          "ga": 0,
-          "min": 0,
-          "gaa": 0.0,
-          "so": 0,
           "w": 0,
           "l": 0,
           "t": 0,
@@ -189930,67 +189929,6 @@
       ]
     },
     {
-      "name": "BENJAMIN MCEACHNIE",
-      "team": "Newmarket Renegades",
-      "team_id": 534100,
-      "jersey": "50",
-      "position": "G",
-      "age": "U14",
-      "tier": "AA",
-      "total_gp": 13,
-      "total_ga": 22,
-      "total_min": 0,
-      "total_gaa": 1.69,
-      "total_so": 3,
-      "total_w": 0,
-      "total_l": 0,
-      "total_t": 0,
-      "sources": [
-        {
-          "source_id": "15489",
-          "source_name": "YSMHL AA",
-          "source_type": "league",
-          "gp": 8,
-          "ga": 19,
-          "min": 0,
-          "gaa": 2.38,
-          "so": 1,
-          "w": 0,
-          "l": 0,
-          "t": 0,
-          "game_logs": []
-        },
-        {
-          "source_id": "15556",
-          "source_name": "OMHA Ex Rep",
-          "source_type": "league",
-          "gp": 1,
-          "ga": 2,
-          "min": 0,
-          "gaa": 2.0,
-          "so": 0,
-          "w": 0,
-          "l": 0,
-          "t": 0,
-          "game_logs": []
-        },
-        {
-          "source_id": "15996",
-          "source_name": "Newmarket AA",
-          "source_type": "tournament",
-          "gp": 4,
-          "ga": 1,
-          "min": 0,
-          "gaa": 0.25,
-          "so": 2,
-          "w": 0,
-          "l": 0,
-          "t": 0,
-          "game_logs": []
-        }
-      ]
-    },
-    {
       "name": "GRAHAM ROBERTSON",
       "team": "Peterborough Petes",
       "team_id": 534523,
@@ -190414,6 +190352,67 @@
           "min": 0,
           "gaa": 0.5,
           "so": 1,
+          "w": 0,
+          "l": 0,
+          "t": 0,
+          "game_logs": []
+        }
+      ]
+    },
+    {
+      "name": "BENJAMIN MCEACHNIE",
+      "team": "Newmarket Renegades",
+      "team_id": 534100,
+      "jersey": "50",
+      "position": "G",
+      "age": "U14",
+      "tier": "AA",
+      "total_gp": 14,
+      "total_ga": 25,
+      "total_min": 0,
+      "total_gaa": 1.79,
+      "total_so": 3,
+      "total_w": 0,
+      "total_l": 0,
+      "total_t": 0,
+      "sources": [
+        {
+          "source_id": "15489",
+          "source_name": "YSMHL AA",
+          "source_type": "league",
+          "gp": 9,
+          "ga": 22,
+          "min": 0,
+          "gaa": 2.44,
+          "so": 1,
+          "w": 0,
+          "l": 0,
+          "t": 0,
+          "game_logs": []
+        },
+        {
+          "source_id": "15556",
+          "source_name": "OMHA Ex Rep",
+          "source_type": "league",
+          "gp": 1,
+          "ga": 2,
+          "min": 0,
+          "gaa": 2.0,
+          "so": 0,
+          "w": 0,
+          "l": 0,
+          "t": 0,
+          "game_logs": []
+        },
+        {
+          "source_id": "15996",
+          "source_name": "Newmarket AA",
+          "source_type": "tournament",
+          "gp": 4,
+          "ga": 1,
+          "min": 0,
+          "gaa": 0.25,
+          "so": 2,
           "w": 0,
           "l": 0,
           "t": 0,
@@ -197787,6 +197786,67 @@
       ]
     },
     {
+      "name": "HENDRIX PARADISE",
+      "team": "Niagara Falls Canucks",
+      "team_id": 534795,
+      "jersey": "35",
+      "position": "G",
+      "age": "U11",
+      "tier": "AA",
+      "total_gp": 14,
+      "total_ga": 35,
+      "total_min": 0,
+      "total_gaa": 2.5,
+      "total_so": 1,
+      "total_w": 0,
+      "total_l": 0,
+      "total_t": 0,
+      "sources": [
+        {
+          "source_id": "15497",
+          "source_name": "TCMHL AA",
+          "source_type": "league",
+          "gp": 11,
+          "ga": 25,
+          "min": 0,
+          "gaa": 2.27,
+          "so": 1,
+          "w": 0,
+          "l": 0,
+          "t": 0,
+          "game_logs": []
+        },
+        {
+          "source_id": "15556",
+          "source_name": "OMHA Ex Rep",
+          "source_type": "league",
+          "gp": 1,
+          "ga": 1,
+          "min": 0,
+          "gaa": 1.0,
+          "so": 0,
+          "w": 0,
+          "l": 0,
+          "t": 0,
+          "game_logs": []
+        },
+        {
+          "source_id": "15764",
+          "source_name": "St. Catharines Early Bird AA",
+          "source_type": "tournament",
+          "gp": 2,
+          "ga": 9,
+          "min": 0,
+          "gaa": 4.5,
+          "so": 0,
+          "w": 0,
+          "l": 0,
+          "t": 0,
+          "game_logs": []
+        }
+      ]
+    },
+    {
       "name": "CHASE THOMAS",
       "team": "Kitchener Jr Rangers (Red)",
       "team_id": 533300,
@@ -199001,67 +199061,6 @@
           "ga": 5,
           "min": 0,
           "gaa": 2.5,
-          "so": 0,
-          "w": 0,
-          "l": 0,
-          "t": 0,
-          "game_logs": []
-        }
-      ]
-    },
-    {
-      "name": "HENDRIX PARADISE",
-      "team": "Niagara Falls Canucks",
-      "team_id": 534795,
-      "jersey": "35",
-      "position": "G",
-      "age": "U11",
-      "tier": "AA",
-      "total_gp": 13,
-      "total_ga": 34,
-      "total_min": 0,
-      "total_gaa": 2.62,
-      "total_so": 1,
-      "total_w": 0,
-      "total_l": 0,
-      "total_t": 0,
-      "sources": [
-        {
-          "source_id": "15497",
-          "source_name": "TCMHL AA",
-          "source_type": "league",
-          "gp": 10,
-          "ga": 24,
-          "min": 0,
-          "gaa": 2.4,
-          "so": 1,
-          "w": 0,
-          "l": 0,
-          "t": 0,
-          "game_logs": []
-        },
-        {
-          "source_id": "15556",
-          "source_name": "OMHA Ex Rep",
-          "source_type": "league",
-          "gp": 1,
-          "ga": 1,
-          "min": 0,
-          "gaa": 1.0,
-          "so": 0,
-          "w": 0,
-          "l": 0,
-          "t": 0,
-          "game_logs": []
-        },
-        {
-          "source_id": "15764",
-          "source_name": "St. Catharines Early Bird AA",
-          "source_type": "tournament",
-          "gp": 2,
-          "ga": 9,
-          "min": 0,
-          "gaa": 4.5,
           "so": 0,
           "w": 0,
           "l": 0,
@@ -201836,8 +201835,8 @@
       "position": "G",
       "age": "U14",
       "tier": "AA",
-      "total_gp": 10,
-      "total_ga": 30,
+      "total_gp": 11,
+      "total_ga": 33,
       "total_min": 0,
       "total_gaa": 3.0,
       "total_so": 0,
@@ -201849,10 +201848,10 @@
           "source_id": "15454",
           "source_name": "HEO AA-A",
           "source_type": "league",
-          "gp": 7,
-          "ga": 17,
+          "gp": 8,
+          "ga": 20,
           "min": 0,
-          "gaa": 2.43,
+          "gaa": 2.5,
           "so": 0,
           "w": 0,
           "l": 0,
@@ -204920,10 +204919,10 @@
       "position": "G",
       "age": "U14",
       "tier": "AA",
-      "total_gp": 14,
-      "total_ga": 49,
+      "total_gp": 15,
+      "total_ga": 52,
       "total_min": 0,
-      "total_gaa": 3.5,
+      "total_gaa": 3.47,
       "total_so": 1,
       "total_w": 0,
       "total_l": 0,
@@ -204933,10 +204932,10 @@
           "source_id": "15489",
           "source_name": "YSMHL AA",
           "source_type": "league",
-          "gp": 8,
-          "ga": 31,
+          "gp": 9,
+          "ga": 34,
           "min": 0,
-          "gaa": 3.88,
+          "gaa": 3.78,
           "so": 0,
           "w": 0,
           "l": 0,
@@ -205656,67 +205655,6 @@
           "ga": 32,
           "min": 0,
           "gaa": 3.56,
-          "so": 0,
-          "w": 0,
-          "l": 0,
-          "t": 0,
-          "game_logs": []
-        }
-      ]
-    },
-    {
-      "name": "RENAUD POIRIER",
-      "team": "Ottawa Valley Silver Seven",
-      "team_id": 533214,
-      "jersey": "31",
-      "position": "G",
-      "age": "U14",
-      "tier": "AA",
-      "total_gp": 12,
-      "total_ga": 43,
-      "total_min": 0,
-      "total_gaa": 3.58,
-      "total_so": 0,
-      "total_w": 0,
-      "total_l": 0,
-      "total_t": 0,
-      "sources": [
-        {
-          "source_id": "15454",
-          "source_name": "HEO AA-A",
-          "source_type": "league",
-          "gp": 8,
-          "ga": 31,
-          "min": 0,
-          "gaa": 3.88,
-          "so": 0,
-          "w": 0,
-          "l": 0,
-          "t": 0,
-          "game_logs": []
-        },
-        {
-          "source_id": "15746",
-          "source_name": "Mary Parkinson AA",
-          "source_type": "tournament",
-          "gp": 2,
-          "ga": 5,
-          "min": 0,
-          "gaa": 2.5,
-          "so": 0,
-          "w": 0,
-          "l": 0,
-          "t": 0,
-          "game_logs": []
-        },
-        {
-          "source_id": "16461",
-          "source_name": "Northumberland Silver Stick",
-          "source_type": "tournament",
-          "gp": 2,
-          "ga": 7,
-          "min": 0,
-          "gaa": 3.5,
           "so": 0,
           "w": 0,
           "l": 0,
@@ -207138,6 +207076,67 @@
       ]
     },
     {
+      "name": "RENAUD POIRIER",
+      "team": "Ottawa Valley Silver Seven",
+      "team_id": 533214,
+      "jersey": "31",
+      "position": "G",
+      "age": "U14",
+      "tier": "AA",
+      "total_gp": 13,
+      "total_ga": 51,
+      "total_min": 0,
+      "total_gaa": 3.92,
+      "total_so": 0,
+      "total_w": 0,
+      "total_l": 0,
+      "total_t": 0,
+      "sources": [
+        {
+          "source_id": "15454",
+          "source_name": "HEO AA-A",
+          "source_type": "league",
+          "gp": 9,
+          "ga": 39,
+          "min": 0,
+          "gaa": 4.33,
+          "so": 0,
+          "w": 0,
+          "l": 0,
+          "t": 0,
+          "game_logs": []
+        },
+        {
+          "source_id": "15746",
+          "source_name": "Mary Parkinson AA",
+          "source_type": "tournament",
+          "gp": 2,
+          "ga": 5,
+          "min": 0,
+          "gaa": 2.5,
+          "so": 0,
+          "w": 0,
+          "l": 0,
+          "t": 0,
+          "game_logs": []
+        },
+        {
+          "source_id": "16461",
+          "source_name": "Northumberland Silver Stick",
+          "source_type": "tournament",
+          "gp": 2,
+          "ga": 7,
+          "min": 0,
+          "gaa": 3.5,
+          "so": 0,
+          "w": 0,
+          "l": 0,
+          "t": 0,
+          "game_logs": []
+        }
+      ]
+    },
+    {
       "name": "EMMETT DUXBURY",
       "team": "St Thomas Jr Stars",
       "team_id": 532765,
@@ -207426,8 +207425,8 @@
       "position": "G",
       "age": "U14",
       "tier": "AA",
-      "total_gp": 8,
-      "total_ga": 32,
+      "total_gp": 9,
+      "total_ga": 36,
       "total_min": 0,
       "total_gaa": 4.0,
       "total_so": 0,
@@ -207439,8 +207438,8 @@
           "source_id": "15497",
           "source_name": "TCMHL AA",
           "source_type": "league",
-          "gp": 8,
-          "ga": 32,
+          "gp": 9,
+          "ga": 36,
           "min": 0,
           "gaa": 4.0,
           "so": 0,
@@ -209872,10 +209871,10 @@
       "position": "G",
       "age": "U14",
       "tier": "AA",
-      "total_gp": 16,
-      "total_ga": 76,
+      "total_gp": 17,
+      "total_ga": 81,
       "total_min": 0,
-      "total_gaa": 4.75,
+      "total_gaa": 4.76,
       "total_so": 1,
       "total_w": 0,
       "total_l": 0,
@@ -209885,10 +209884,10 @@
           "source_id": "15497",
           "source_name": "TCMHL AA",
           "source_type": "league",
-          "gp": 12,
-          "ga": 64,
+          "gp": 13,
+          "ga": 69,
           "min": 0,
-          "gaa": 5.33,
+          "gaa": 5.31,
           "so": 0,
           "w": 0,
           "l": 0,
@@ -210532,6 +210531,81 @@
       ]
     },
     {
+      "name": "WILLIAM CHAFE",
+      "team": "Brampton 45s",
+      "team_id": 534781,
+      "jersey": "90",
+      "position": "G",
+      "age": "U11",
+      "tier": "AA",
+      "total_gp": 13,
+      "total_ga": 71,
+      "total_min": 0,
+      "total_gaa": 5.46,
+      "total_so": 0,
+      "total_w": 0,
+      "total_l": 0,
+      "total_t": 0,
+      "sources": [
+        {
+          "source_id": "15497",
+          "source_name": "TCMHL AA",
+          "source_type": "league",
+          "gp": 9,
+          "ga": 53,
+          "min": 0,
+          "gaa": 5.89,
+          "so": 0,
+          "w": 0,
+          "l": 0,
+          "t": 0,
+          "game_logs": []
+        },
+        {
+          "source_id": "15556",
+          "source_name": "OMHA Ex Rep",
+          "source_type": "league",
+          "gp": 1,
+          "ga": 2,
+          "min": 0,
+          "gaa": 2.0,
+          "so": 0,
+          "w": 0,
+          "l": 0,
+          "t": 0,
+          "game_logs": []
+        },
+        {
+          "source_id": "15940",
+          "source_name": "TNT Early Bird",
+          "source_type": "tournament",
+          "gp": 1,
+          "ga": 6,
+          "min": 0,
+          "gaa": 6.0,
+          "so": 0,
+          "w": 0,
+          "l": 0,
+          "t": 0,
+          "game_logs": []
+        },
+        {
+          "source_id": "16075",
+          "source_name": "Kitchener Oktoberfest",
+          "source_type": "tournament",
+          "gp": 2,
+          "ga": 10,
+          "min": 0,
+          "gaa": 5.0,
+          "so": 0,
+          "w": 0,
+          "l": 0,
+          "t": 0,
+          "game_logs": []
+        }
+      ]
+    },
+    {
       "name": "PALMIERI LUCAS",
       "team": "Toronto Eagles",
       "team_id": 554666,
@@ -210636,81 +210710,6 @@
           "ga": 11,
           "min": 0,
           "gaa": 5.5,
-          "so": 0,
-          "w": 0,
-          "l": 0,
-          "t": 0,
-          "game_logs": []
-        }
-      ]
-    },
-    {
-      "name": "WILLIAM CHAFE",
-      "team": "Brampton 45s",
-      "team_id": 534781,
-      "jersey": "90",
-      "position": "G",
-      "age": "U11",
-      "tier": "AA",
-      "total_gp": 12,
-      "total_ga": 68,
-      "total_min": 0,
-      "total_gaa": 5.67,
-      "total_so": 0,
-      "total_w": 0,
-      "total_l": 0,
-      "total_t": 0,
-      "sources": [
-        {
-          "source_id": "15497",
-          "source_name": "TCMHL AA",
-          "source_type": "league",
-          "gp": 8,
-          "ga": 50,
-          "min": 0,
-          "gaa": 6.25,
-          "so": 0,
-          "w": 0,
-          "l": 0,
-          "t": 0,
-          "game_logs": []
-        },
-        {
-          "source_id": "15556",
-          "source_name": "OMHA Ex Rep",
-          "source_type": "league",
-          "gp": 1,
-          "ga": 2,
-          "min": 0,
-          "gaa": 2.0,
-          "so": 0,
-          "w": 0,
-          "l": 0,
-          "t": 0,
-          "game_logs": []
-        },
-        {
-          "source_id": "15940",
-          "source_name": "TNT Early Bird",
-          "source_type": "tournament",
-          "gp": 1,
-          "ga": 6,
-          "min": 0,
-          "gaa": 6.0,
-          "so": 0,
-          "w": 0,
-          "l": 0,
-          "t": 0,
-          "game_logs": []
-        },
-        {
-          "source_id": "16075",
-          "source_name": "Kitchener Oktoberfest",
-          "source_type": "tournament",
-          "gp": 2,
-          "ga": 10,
-          "min": 0,
-          "gaa": 5.0,
           "so": 0,
           "w": 0,
           "l": 0,
@@ -212885,19 +212884,19 @@
       "source_id": "15454",
       "source_name": "HEO AA-A",
       "source_type": "league",
-      "gp": 16,
-      "w": 9,
+      "gp": 17,
+      "w": 10,
       "l": 5,
       "t": 2,
-      "pts": 20,
-      "gf": 54,
-      "ga": 53,
-      "diff": 1,
-      "pim": 133,
+      "pts": 22,
+      "gf": 62,
+      "ga": 56,
+      "diff": 6,
+      "pim": 139,
       "ppg": 13,
-      "ppo": 42,
-      "ppga": 7,
-      "ppoa": 37,
+      "ppo": 43,
+      "ppga": 8,
+      "ppoa": 39,
       "shg": 0,
       "shga": 3
     },
@@ -212910,19 +212909,19 @@
       "source_id": "15454",
       "source_name": "HEO AA-A",
       "source_type": "league",
-      "gp": 16,
+      "gp": 17,
       "w": 5,
-      "l": 8,
+      "l": 9,
       "t": 3,
       "pts": 13,
-      "gf": 54,
-      "ga": 67,
-      "diff": -13,
-      "pim": 144,
-      "ppg": 17,
-      "ppo": 40,
+      "gf": 57,
+      "ga": 75,
+      "diff": -18,
+      "pim": 148,
+      "ppg": 18,
+      "ppo": 42,
       "ppga": 11,
-      "ppoa": 41,
+      "ppoa": 42,
       "shg": 1,
       "shga": 3
     },
@@ -213777,6 +213776,31 @@
       "shga": 0
     },
     {
+      "team_id": 534100,
+      "team_name": "Newmarket Renegades",
+      "division_title": "U14 AA",
+      "age": "U14",
+      "tier": "AA",
+      "source_id": "15489",
+      "source_name": "YSMHL AA",
+      "source_type": "league",
+      "gp": 18,
+      "w": 7,
+      "l": 7,
+      "t": 4,
+      "pts": 18,
+      "gf": 49,
+      "ga": 47,
+      "diff": 2,
+      "pim": 199,
+      "ppg": 6,
+      "ppo": 38,
+      "ppga": 11,
+      "ppoa": 59,
+      "shg": 3,
+      "shga": 3
+    },
+    {
       "team_id": 534128,
       "team_name": "Barrie Colts",
       "division_title": "U14 AA",
@@ -213802,31 +213826,6 @@
       "shga": 1
     },
     {
-      "team_id": 534100,
-      "team_name": "Newmarket Renegades",
-      "division_title": "U14 AA",
-      "age": "U14",
-      "tier": "AA",
-      "source_id": "15489",
-      "source_name": "YSMHL AA",
-      "source_type": "league",
-      "gp": 17,
-      "w": 7,
-      "l": 7,
-      "t": 3,
-      "pts": 17,
-      "gf": 46,
-      "ga": 44,
-      "diff": 2,
-      "pim": 172,
-      "ppg": 5,
-      "ppo": 34,
-      "ppga": 8,
-      "ppoa": 54,
-      "shg": 3,
-      "shga": 3
-    },
-    {
       "team_id": 534178,
       "team_name": "Collingwood Jr Blues",
       "division_title": "U14 AA",
@@ -213835,19 +213834,19 @@
       "source_id": "15489",
       "source_name": "YSMHL AA",
       "source_type": "league",
-      "gp": 15,
+      "gp": 16,
       "w": 7,
       "l": 6,
-      "t": 2,
-      "pts": 16,
-      "gf": 43,
-      "ga": 45,
+      "t": 3,
+      "pts": 17,
+      "gf": 46,
+      "ga": 48,
       "diff": -2,
-      "pim": 126,
-      "ppg": 12,
-      "ppo": 44,
-      "ppga": 8,
-      "ppoa": 49,
+      "pim": 138,
+      "ppg": 15,
+      "ppo": 49,
+      "ppga": 9,
+      "ppoa": 53,
       "shg": 2,
       "shga": 2
     },
@@ -214652,6 +214651,31 @@
       "shga": 4
     },
     {
+      "team_id": 534795,
+      "team_name": "Niagara Falls Canucks",
+      "division_title": "U11 AA",
+      "age": "U11",
+      "tier": "AA",
+      "source_id": "15497",
+      "source_name": "TCMHL AA",
+      "source_type": "league",
+      "gp": 20,
+      "w": 7,
+      "l": 11,
+      "t": 2,
+      "pts": 16,
+      "gf": 45,
+      "ga": 60,
+      "diff": -15,
+      "pim": 185,
+      "ppg": 8,
+      "ppo": 46,
+      "ppga": 10,
+      "ppoa": 52,
+      "shg": 1,
+      "shga": 3
+    },
+    {
       "team_id": 534728,
       "team_name": "Glancaster Bombers",
       "division_title": "U11 AA",
@@ -214700,31 +214724,6 @@
       "ppoa": 50,
       "shg": 3,
       "shga": 0
-    },
-    {
-      "team_id": 534795,
-      "team_name": "Niagara Falls Canucks",
-      "division_title": "U11 AA",
-      "age": "U11",
-      "tier": "AA",
-      "source_id": "15497",
-      "source_name": "TCMHL AA",
-      "source_type": "league",
-      "gp": 19,
-      "w": 6,
-      "l": 11,
-      "t": 2,
-      "pts": 14,
-      "gf": 42,
-      "ga": 59,
-      "diff": -17,
-      "pim": 181,
-      "ppg": 8,
-      "ppo": 43,
-      "ppga": 10,
-      "ppoa": 52,
-      "shg": 1,
-      "shga": 3
     },
     {
       "team_id": 534777,
@@ -214810,19 +214809,19 @@
       "source_id": "15497",
       "source_name": "TCMHL AA",
       "source_type": "league",
-      "gp": 18,
+      "gp": 19,
       "w": 1,
-      "l": 16,
+      "l": 17,
       "t": 1,
       "pts": 3,
-      "gf": 27,
-      "ga": 117,
-      "diff": -90,
-      "pim": 180,
+      "gf": 28,
+      "ga": 120,
+      "diff": -92,
+      "pim": 200,
       "ppg": 3,
       "ppo": 32,
       "ppga": 19,
-      "ppoa": 57,
+      "ppoa": 60,
       "shg": 0,
       "shga": 5
     },
@@ -215035,21 +215034,21 @@
       "source_id": "15497",
       "source_name": "TCMHL AA",
       "source_type": "league",
-      "gp": 17,
-      "w": 5,
+      "gp": 18,
+      "w": 6,
       "l": 9,
       "t": 3,
-      "pts": 13,
-      "gf": 56,
-      "ga": 66,
-      "diff": -10,
-      "pim": 184,
-      "ppg": 11,
-      "ppo": 65,
-      "ppga": 13,
-      "ppoa": 55,
-      "shg": 3,
-      "shga": 7
+      "pts": 15,
+      "gf": 61,
+      "ga": 70,
+      "diff": -9,
+      "pim": 192,
+      "ppg": 14,
+      "ppo": 70,
+      "ppga": 14,
+      "ppoa": 57,
+      "shg": 4,
+      "shga": 8
     },
     {
       "team_id": 537295,
@@ -215135,21 +215134,21 @@
       "source_id": "15497",
       "source_name": "TCMHL AA",
       "source_type": "league",
-      "gp": 19,
+      "gp": 20,
       "w": 0,
-      "l": 18,
+      "l": 19,
       "t": 1,
       "pts": 1,
-      "gf": 35,
-      "ga": 119,
-      "diff": -84,
-      "pim": 279,
-      "ppg": 10,
-      "ppo": 50,
-      "ppga": 24,
-      "ppoa": 76,
-      "shg": 0,
-      "shga": 7
+      "gf": 39,
+      "ga": 124,
+      "diff": -85,
+      "pim": 291,
+      "ppg": 11,
+      "ppo": 52,
+      "ppga": 27,
+      "ppoa": 81,
+      "shg": 1,
+      "shga": 8
     },
     {
       "team_id": 552115,
@@ -261314,26 +261313,6 @@
       "division": "U14 AA"
     },
     {
-      "game_id": 3225936,
-      "date": "Dec 10, 2026",
-      "time": "8:00 PM",
-      "timestamp": "2026-12-11T01:00:00Z",
-      "status": "scheduled",
-      "location": "Cavanagh Sensplex (Cavanagh Sensplex)",
-      "source_id": "15454",
-      "source_name": "HEO AA-A",
-      "source_type": "league",
-      "home_id": 533214,
-      "home_name": "Ottawa Valley Silver Seven",
-      "home_goals": null,
-      "home_result": null,
-      "visitor_id": 533213,
-      "visitor_name": "Eastern Ontario Cobras",
-      "visitor_goals": null,
-      "visitor_result": null,
-      "division": "U14 AA"
-    },
-    {
       "game_id": 3227600,
       "date": "Dec 10, 2026",
       "time": "8:15 PM",
@@ -264258,19 +264237,19 @@
       "date": "Dec 17, 2026",
       "time": "7:00 PM",
       "timestamp": "2026-12-18T00:00:00Z",
-      "status": "scheduled",
+      "status": "final",
       "location": "Cavanagh Sensplex (Cavanagh Sensplex)",
       "source_id": "15454",
       "source_name": "HEO AA-A",
       "source_type": "league",
       "home_id": 533214,
       "home_name": "Ottawa Valley Silver Seven",
-      "home_goals": null,
-      "home_result": null,
+      "home_goals": 3,
+      "home_result": "L",
       "visitor_id": 533211,
       "visitor_name": "Rideau St Lawrence Kings",
-      "visitor_goals": null,
-      "visitor_result": null,
+      "visitor_goals": 8,
+      "visitor_result": "W",
       "division": "U14 AA"
     },
     {
@@ -264278,19 +264257,19 @@
       "date": "Dec 17, 2026",
       "time": "7:00 PM",
       "timestamp": "2026-12-18T00:00:00Z",
-      "status": "scheduled",
+      "status": "final",
       "location": "Susan Fennell (3)",
       "source_id": "15497",
       "source_name": "TCMHL AA",
       "source_type": "league",
       "home_id": 534781,
       "home_name": "Brampton 45s",
-      "home_goals": null,
-      "home_result": null,
+      "home_goals": 1,
+      "home_result": "L",
       "visitor_id": 534795,
       "visitor_name": "Niagara Falls Canucks",
-      "visitor_goals": null,
-      "visitor_result": null,
+      "visitor_goals": 3,
+      "visitor_result": "W",
       "division": "U11 AA"
     },
     {
@@ -264298,19 +264277,19 @@
       "date": "Dec 17, 2026",
       "time": "7:30 PM",
       "timestamp": "2026-12-18T00:30:00Z",
-      "status": "scheduled",
+      "status": "final",
       "location": "Waterford (Waterford)",
       "source_id": "15497",
       "source_name": "TCMHL AA",
       "source_type": "league",
       "home_id": 537296,
       "home_name": "Norfolk Knights",
-      "home_goals": null,
-      "home_result": null,
+      "home_goals": 4,
+      "home_result": "L",
       "visitor_id": 534746,
       "visitor_name": "Glancaster Bombers",
-      "visitor_goals": null,
-      "visitor_result": null,
+      "visitor_goals": 5,
+      "visitor_result": "W",
       "division": "U14 AA"
     },
     {
@@ -264318,19 +264297,19 @@
       "date": "Dec 17, 2026",
       "time": "8:15 PM",
       "timestamp": "2026-12-18T01:15:00Z",
-      "status": "scheduled",
+      "status": "final",
       "location": "Eddie Bush (Eddie Bush)",
       "source_id": "15489",
       "source_name": "YSMHL AA",
       "source_type": "league",
       "home_id": 534178,
       "home_name": "Collingwood Jr Blues",
-      "home_goals": null,
-      "home_result": null,
+      "home_goals": 3,
+      "home_result": "T",
       "visitor_id": 534100,
       "visitor_name": "Newmarket Renegades",
-      "visitor_goals": null,
-      "visitor_result": null,
+      "visitor_goals": 3,
+      "visitor_result": "T",
       "division": "U14 AA"
     },
     {
@@ -265794,26 +265773,6 @@
       "division": "U14 AA"
     },
     {
-      "game_id": 3242136,
-      "date": "Dec 20, 2026",
-      "time": "4:00 PM",
-      "timestamp": "2026-12-20T21:00:00Z",
-      "status": "scheduled",
-      "location": "Benson (Pad 1)",
-      "source_id": "15454",
-      "source_name": "HEO AA-A",
-      "source_type": "league",
-      "home_id": 533212,
-      "home_name": "Seaway Valley Rapids",
-      "home_goals": null,
-      "home_result": null,
-      "visitor_id": 533214,
-      "visitor_name": "Ottawa Valley Silver Seven",
-      "visitor_goals": null,
-      "visitor_result": null,
-      "division": "U14 AA"
-    },
-    {
       "game_id": 3242642,
       "date": "Dec 20, 2026",
       "time": "4:15 PM",
@@ -265992,6 +265951,26 @@
       "visitor_goals": null,
       "visitor_result": null,
       "division": "U11 AA"
+    },
+    {
+      "game_id": 3242136,
+      "date": "Dec 20, 2026",
+      "time": "6:00 PM",
+      "timestamp": "2026-12-20T23:00:00Z",
+      "status": "scheduled",
+      "location": "Benson (Pad 1)",
+      "source_id": "15454",
+      "source_name": "HEO AA-A",
+      "source_type": "league",
+      "home_id": 533212,
+      "home_name": "Seaway Valley Rapids",
+      "home_goals": null,
+      "home_result": null,
+      "visitor_id": 533214,
+      "visitor_name": "Ottawa Valley Silver Seven",
+      "visitor_goals": null,
+      "visitor_result": null,
+      "division": "U14 AA"
     },
     {
       "game_id": 3243109,
