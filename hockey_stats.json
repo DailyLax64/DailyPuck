@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:35:34.477802+00:00",
+  "generated_at": "2026-12-25T14:28:45.134720+00:00",
   "total_skaters": 3478,
   "total_goalies": 480,
   "total_standings_rows": 597,
@@ -179002,7 +179002,7 @@
       "name": "BEN SCOTT",
       "team": "Scarborough Ice Raiders",
       "team_id": 565742,
-      "jersey": "16",
+      "jersey": "0",
       "position": "F",
       "age": "U11",
       "tier": "AA",
